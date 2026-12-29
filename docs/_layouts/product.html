@@ -146,7 +146,8 @@
       <a href="/terms.html">{{ t.terms }}</a>
       <a href="https://github.com/NavoMessenger/Navo-Client">GitHub</a>
       <a href="https://github.com/NavoMessenger/Navo-Client/blob/main/docs/BUILD{% unless page.lang == 'en' %}.{{ page.lang }}{% endunless %}.md">BUILD.md</a>
-      <a href="https://github.com/iebb/mithka">♡ Mithka</a>
+      <a href="https://github.com/iebb/mithka">♡ Mithka</a>{% if page.view == 'index' %}
+      <a href="https://ton.app/app/navo" target="_blank" rel="noopener" dir="auto">{{ t.tonApp | escape }}</a>{% endif %}
     </nav>
   </div>
 </footer>

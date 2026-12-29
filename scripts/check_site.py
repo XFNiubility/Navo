@@ -15,6 +15,11 @@ ORIGIN = "https://www.navo.im"
 LANGS = ("en", "zh-CN", "ru", "es", "pt-BR", "ar", "fa", "tr", "id", "ja")
 PLATFORMS = {"android", "ios", "windows", "macos"}
 ROOTS = {lang: "/" if lang == "en" else f"/{lang}/" for lang in LANGS}
+TESTNET_TERMS = {
+    "en": "testnet", "zh-CN": "测试网", "ru": "тестовой сети", "es": "red de pruebas",
+    "pt-BR": "rede de testes", "ar": "شبكة TON التجريبية", "fa": "شبکهٔ آزمایشی",
+    "tr": "test ağı", "id": "jaringan uji", "ja": "テストネット",
+}
 
 
 def read_html(site, path):
@@ -40,6 +45,8 @@ def verify(site, routes):
     workflows = versioned | {"qr", "login", "notify", "cache", "media", "search", "saved", "schedule"}
     assert {routes[k] for k in workflows} <= articles
     related_guides = set()
+    ton_url = "https://ton.app/app/navo"
+    ton_labels = set()
     for lang, root in ROOTS.items():
         catalog = read_html(site, root + routes["guides"])
         jumps = [a["href"] for a in catalog.select(".guide-jumps a")]
@@ -59,6 +66,20 @@ def verify(site, routes):
             assert url in urls and doc.html["lang"] == lang, path
             assert (doc.html.get("dir") == "rtl") == (lang in ("ar", "fa")), path
             assert doc.body["data-section"] == view, path
+            # Ton.app reads the public homepage HTML without executing JavaScript.
+            listing = doc.find_all("a", href=ton_url)
+            if view == "index":
+                assert len(listing) == 1 and listing[0].find_parent("footer"), path
+                link = listing[0]
+                assert link.get("target") == "_blank" and "noopener" in link.get("rel", []), path
+                label = link.get_text(strip=True)
+                assert "Ton.app" in label and label not in ton_labels, path
+                ton_labels.add(label)
+                badge = doc.select_one(f'#features a[href="{root + routes["badge"]}"]')
+                text = badge.find_parent("article").p.get_text(" ", strip=True)
+                assert "TON" in text and "NFT" in text and TESTNET_TERMS[lang] in text, path
+            else:
+                assert not listing, path
             assert len(doc.select("h1")) == 1 and doc.h1.get_text(strip=True), path
             assert not doc.select('meta[name="robots"][content*="noindex"]'), path
             assert [n["href"] for n in doc.select('link[rel="canonical"]')] == [url], path
