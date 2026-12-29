@@ -26,6 +26,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include head_custom.html %}
   <title>{{ title | escape }}</title>
   <meta name="description" content="{{ description | escape }}">
   <link rel="canonical" href="{{ url }}">
@@ -42,7 +43,6 @@
   {% endunless %}{% endfor %}
   <meta name="twitter:title" content="{{ title | escape }}">
   <meta name="twitter:description" content="{{ description | escape }}">
-  {% include head_custom.html %}
   <link rel="stylesheet" href="/assets/css/product.css?v={{ site.github.build_revision | slice: 0, 10 }}">
   {% if page.kind == 'library' or page.kind == 'guide' or page.kind == 'support' %}
   {% include page-schema.html %}
