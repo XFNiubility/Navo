@@ -6,6 +6,7 @@
     <nav class="trail">
       <a href="{{ t.root }}">Navo</a><span aria-hidden="true">/</span>
       <a href="{{ t.root }}guides/">{{ t.guides }}</a><span aria-hidden="true">/</span>
+      {% if current.topic %}<a href="{{ t.root }}guides/#group-{{ current.group }}">{{ ui[current.group] | escape }}</a><span aria-hidden="true">/</span>{% endif %}
       <span>{% if page.kind == 'guide' %}{{ page.title | escape }}{% else %}{{ ui.install }}{% endif %}</span>
     </nav>
     <aside class="chapters">
@@ -40,6 +41,9 @@
         <small class="guide-version" data-nosnippet><bdi>Navo {{ current.version }}</bdi> · {{ ui.versionNote | escape }}</small>
         {% endif %}
         {% endif %}
+        {% if current.topic == 'T' %}<p class="scope">{{ ui.marketScope | escape }}</p>{% endif %}
+        {% if page.message_scope %}<p class="scope">{{ ui.aiScope | escape }} <a href="https://telegram.org/tos/content-licensing">{{ ui.telegramTerms | escape }}</a></p>{% endif %}
+        {% if page.view == 'badge' %}<p class="scope">{{ ui.badgeLegacy | escape }}</p>{% endif %}
       </header>
       {% if page.kind == 'platform' or page.view == 'client' or page.view == 'compare' %}
         {% include edition.html %}
@@ -217,15 +221,19 @@ attachments/42/route.pdf</code></pre>
             {% assign folders_guide = local_pages | where: 'view', 'folders' | first %}
             <p><a href="{{ folders_guide.url }}">{{ folders_guide.title | escape }}</a></p>
           {% endif %}
-          {% if page.view == 'assistant' or page.view == 'summaries' or page.view == 'privacy' or page.view == 'share' %}
-            <p>{{ t.aiNotice }} <a href="{{ help }}privacy.html">{{ t.privacy }}</a></p>
+          {% if current.topic %}
+            <p><a href="{{ help }}privacy.html">{{ t.privacy }}</a>{% if current.topic != 'A' %} · <a href="https://badge.navo.im/">{{ ui.badgeWeb | escape }}</a>{% endif %}</p>
           {% elsif page.view == 'client' or page.view == 'compare' %}
             <p><a href="https://github.com/NavoMessenger/Navo-Client">GitHub · Navo-Client</a> · <a href="{{ help }}privacy.html">{{ t.privacy }}</a></p>
           {% endif %}
         </aside>
+        {% if current.topic %}
+          <p class="sources">{{ ui.source }} · <a href="{{ t.root }}download.html">{{ t.download | escape }}</a> · <a href="https://github.com/NavoMessenger/Navo/releases"><bdi dir="ltr">GitHub Releases</bdi></a>{% if page.view == 'privacy' %} · <a href="https://www.nvidia.com/en-us/about-nvidia/privacy-policy/">NVIDIA</a> · <a href="https://ollama.com/privacy">Ollama</a>{% endif %}</p>
+        {% endif %}
         {% if current.source %}
           <p class="sources">{{ ui.source }} · <a href="{{ current.source }}">{{ page.short | escape }} ({{ current.publisher | default: 'Telegram' | escape }})</a>{% if page.view == 'login' %} · <a href="https://telegram.org/support">{{ ui.telegramHelp | escape }}</a>{% endif %}</p>
         {% endif %}
+        {% if current.evidence %}
         <p class="sources implementation">
           {{ ui.source }} · <a href="{{ snapshot }}{{ current.evidence }}"><bdi dir="ltr">Navo · GitHub</bdi></a>
           {% if page.view == 'timer' %} · <a href="https://telegram.org/blog/ultimate-privacy-topics-2-0#auto-delete-all-chats">Telegram · {{ page.short | escape }}</a>{% endif %}
@@ -233,9 +241,9 @@ attachments/42/route.pdf</code></pre>
           {% if page.view == 'translate' %} · <a href="{{ snapshot }}lib/settings/translation_controller.dart">{{ ui.language | escape }}</a>{% endif %}
           {% if page.view == 'client' %} · <a href="https://web.telegram.org/">Telegram Web</a>{% endif %}
           {% if page.view == 'devices' %} · <a href="https://core.telegram.org/method/account.resetAuthorization"><bdi>Telegram · 24 h</bdi></a>{% endif %}
-          {% if page.view == 'privacy' %} · <a href="https://www.nvidia.com/en-us/about-nvidia/privacy-policy/">NVIDIA</a> · <a href="https://ollama.com/privacy">Ollama</a>{% endif %}
-          {% if page.view == 'badge' or page.view == 'export' %} · <a href="https://github.com/NavoMessenger/Navo/releases/tag/4.3.3"><bdi>Navo 4.3.3</bdi></a>{% endif %}
+          {% if page.view == 'export' %} · <a href="https://github.com/NavoMessenger/Navo/releases/tag/4.3.3"><bdi>Navo 4.3.3</bdi></a>{% endif %}
         </p>
+        {% endif %}
         <nav class="related">
           <h2>{{ ui.related }}</h2>
           {% for key in current.related %}
@@ -244,6 +252,17 @@ attachments/42/route.pdf</code></pre>
           {% endfor %}
           <a href="{{ t.root }}support.html">{{ t.support }}</a>
         </nav>
+        {% if page.hub %}
+          <details class="topic-index">
+            <summary>{{ ui[current.group] | escape }} · {{ ui.all | escape }}</summary>
+            <nav>
+              {% for item in chapters %}{% if item.group == current.group and item.view != page.view %}
+                {% assign target = local_pages | where: 'view', item.view | first %}
+                <a href="{{ target.url }}">{{ target.title | escape }}</a>
+              {% endif %}{% endfor %}
+            </nav>
+          </details>
+        {% endif %}
         <nav class="turn-page">
           {% if position > 0 %}
             {% assign n = position | minus: 1 %}
