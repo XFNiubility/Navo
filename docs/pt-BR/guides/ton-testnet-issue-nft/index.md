@@ -14,7 +14,11 @@ steps:
   - "Confira o estado da coleção e abra a página que o participante vai ver."
 question: "Preço zero dispensa saldo?"
 tip: "Ainda pode haver taxa de rede e adiantamento para execução."
-example: "Um evento gratuito pode oferecer o emblema comum e deixar a conversão para depois."
+example: "Para incluir colegas sem carteira no reencontro, emita um emblema comum com conversão opcional. A emissão direta de NFT exige carteira mesmo com preço zero."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Allow NFT upgrades"
+  - "Direct mint"
+web_labels: true
 ---

@@ -14,7 +14,12 @@ steps:
   - "Setelah konfirmasi cocokkan pesanan dengan dompet dan pemilik baru nomor itu."
 question: "Di mana pengembalian terlihat?"
 tip: "Cocokkan pengembalian uang muka pembeli dan biaya jaringan secara terpisah pada bukti transaksi."
-example: "Jika jumlah dompet berbeda dari poster, baca rinciannya sebelum menandatangani."
+example: "Jika ada pengembalian uang muka, cocokkan nomor pesanan dan pastikan tujuannya dompet yang Anda pakai untuk membayar. Dana masuk penjual dicatat terpisah."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Buy"
+  - "Execution refund received"
+web_labels: true
+verify: true
 ---

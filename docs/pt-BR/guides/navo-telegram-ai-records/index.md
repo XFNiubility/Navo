@@ -14,8 +14,12 @@ steps:
   - "No destino, confira a conta e restaure. Verifique os registros mesclados antes de apagar a cópia."
 question: "Restaurar ativa o envio automático?"
 tip: "Não. Confira o aparelho e as regras à parte. Se a conta ou a senha não conferir, preserve o arquivo original."
-example: "Use uma nota com uma data conhecida para conferir se a restauração funcionou."
+example: "Antes do backup, anote “Confirmar sala 14” em um resumo de teste. Depois de restaurar, procure a conversa nos registros e abra a nota."
 message_scope: true
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Telegram records"
+  - "Encrypted backup"
+  - "Restore records"
 ---

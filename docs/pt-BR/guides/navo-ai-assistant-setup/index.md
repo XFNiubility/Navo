@@ -14,8 +14,12 @@ steps:
   - "Selecione o modelo, envie uma pergunta curta e confira a resposta e o registro de uso."
 question: "O botão de mais envia a conversa do Telegram?"
 tip: "Abrir o assistente não anexa o histórico nem o rascunho automaticamente. Confira o campo de texto e os anexos."
-example: "Peça uma lista para uma pedalada curta. Confira se inclui água, capacete e luzes."
+example: "Escreva “Faça uma lista só com água, capacete e luzes”. Se aparecer algo a mais, peça “Deixe só os três itens que eu mencionei”. Assim você testa a continuidade da conversa."
 hub: true
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Connect via API"
+  - "Search models"
+exercise: true
 ---

@@ -14,7 +14,13 @@ steps:
   - "Periksa Lencana saya sebelum mengulangi permintaan yang terputus."
 question: "Mengapa teman bisa mengambil?"
 tip: "Periksa batas penerima, status jeda dan sisa setiap desain."
-example: "Jika teman membagikan kartu 007, buka halaman acara untuk memperoleh nomor sendiri."
+example: "Teman Anda membagikan kartu 007. Ketuk “Claim your own” jika tersedia atau minta tautan acara. Nomor 007 tetap milik teman Anda."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Numbered card"
+  - "Claim your own"
+  - "My number"
+web_labels: true
+verify: true
 ---

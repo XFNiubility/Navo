@@ -14,7 +14,11 @@ steps:
   - "Uji di obrolan aktif dan hapus pilihan setelah selesai."
 question: "Mengapa impor belum mengubah jawaban?"
 tip: "Cek aktivasi umum, pilihan asisten dan pengaturan obrolan."
-example: "Bandingkan daftar belanja dengan dan tanpa keterampilan pengelompokan."
+example: "Coba keterampilan yang menandai judul lebih dari sepuluh kata. Beri asisten penyunting judul sepanjang dua belas kata, lalu pastikan keterampilan ini tetap nonaktif di asisten penerjemah."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Skills"
+  - "Import skill"
+exercise: true
 ---

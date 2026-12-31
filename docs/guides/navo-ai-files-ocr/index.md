@@ -14,7 +14,10 @@ steps:
   - "Ask about distinctive details on the first and last pages. Compare with the source and retry only the missing section."
 question: "Why is there a preview but no answer about the file?"
 tip: "The preview confirms selection. Verify file type, extracted text, model capabilities and read permissions."
-example: "Put “check number 742” on the last page of a test file. If the answer misses it, check for truncation."
+example: "Try a sample invoice with “Total 742” on the last page. If only the header comes back, attach just the last page to distinguish a reading limit from a misread digit."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Text attachment read limit (MiB)"
+exercise: true
 ---

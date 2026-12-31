@@ -14,7 +14,11 @@ steps:
   - "Prueba la lectura, edita una copia si hace falta y revoca el acceso al terminar."
 question: "¿No se guardan los cambios?"
 tip: "Revisa el permiso de escritura y las acciones rechazadas."
-example: "Copia solo el orden del día a una carpeta vacía. Deja fuera las notas personales."
+example: "Guarda «Sala 14» en agenda.txt dentro de la carpeta vinculada. Pide que lea la línea e intenta cambiarla en ese archivo de prueba. Con acceso de solo lectura, seguirá diciendo «Sala 14»."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Workspaces"
+  - "Link folder"
+exercise: true
 ---

@@ -14,9 +14,13 @@ steps:
   - "Return to the initiating account and confirm the full address. Binding or unbinding alone does not transfer funds."
 question: "Why can’t I sell after binding?"
 tip: "Wallet ownership, market access and ownership of the specific number are checked separately. Public testnet trials used the website and a private iPhone build. A test result does not guarantee access in a store release."
-example: "With two Telegram accounts on the phone, verify which account opened the wallet request before confirming."
+example: "If account A started the request and Telegram now shows account B, switch back to A. Compare the full address in Navo with the wallet, even if both accounts use the same display name."
 search_terms: "Why is the NFT market read-only on TON testnet?"
 hub: true
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Wallet"
+  - "Connect test wallet"
+web_labels: true
 ---

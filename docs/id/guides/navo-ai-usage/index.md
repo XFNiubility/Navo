@@ -14,7 +14,11 @@ steps:
   - "Jeda bila perlu. Setelah melanjutkan, cocokkan satu pertanyaan singkat dengan catatan penyedia."
 question: "Apakah harga kosong berarti gratis?"
 tip: "Tidak. Perkiraan perlu data harga dan penghitung tidak membatasi pengeluaran harian."
-example: "Mengambil daftar model dan membuat judul obrolan bisa menambah permintaan."
+example: "Satu pertanyaan bisa diikuti permintaan kedua untuk judul percakapan. Cocokkan model di setiap baris. Biaya untuk baris tanpa tarif belum dapat dipastikan."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Requests today"
+  - "Statistics"
+verify: true
 ---

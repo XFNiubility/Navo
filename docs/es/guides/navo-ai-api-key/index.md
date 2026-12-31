@@ -14,7 +14,11 @@ steps:
   - "Abre una conversación nueva y prueba el modelo. Tu cuenta puede requerir permisos adicionales."
 question: "¿Por qué se borró la clave?"
 tip: "Cambiar de servicio o dirección vacía el campo. Verifica el dominio antes de volver a introducirla. Revoca las claves antiguas en el proveedor."
-example: "Copia el identificador con el sufijo de versión, aunque el nombre del menú sea más corto."
+example: "Si pegas la dirección de inicio de sesión como URL base, la lista puede fallar aunque la clave funcione. Copia la base de la API y comprueba que la ruta de versión no esté repetida."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Providers"
+  - "Fetch models"
+verify: true
 ---

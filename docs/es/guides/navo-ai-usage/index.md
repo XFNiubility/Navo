@@ -14,7 +14,11 @@ steps:
   - "Pausa las consultas si lo necesitas. Al reanudarlas contrasta una prueba con la factura del proveedor."
 question: "¿Un precio ausente significa que es gratis?"
 tip: "Faltan datos para calcularlo. El contador no fija un límite de gasto."
-example: "Pedir la lista de modelos o crear un título puede añadir consultas."
+example: "Una sola pregunta puede generar otra solicitud para el título. Comprueba el modelo de cada entrada. Si falta la tarifa, ese importe está por determinar."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Requests today"
+  - "Statistics"
+verify: true
 ---

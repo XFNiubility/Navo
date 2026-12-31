@@ -14,7 +14,11 @@ steps:
   - "Minta satu baris dibaca. Gunakan salinan untuk penyuntingan dan cabut izin setelah selesai."
 question: "Mengapa berkas tidak terbuka?"
 tip: "Periksa ruang aktif, izin sistem, dan lokasi berkas."
-example: "Bandingkan lokasi folder uji dengan dokumen pribadi sebelum memberi izin."
+example: "Taruh berkas uji bertuliskan “Ruang 14” di folder tertaut. Minta asisten membacanya lalu coba ubah berkas itu. Dengan izin baca saja, berkas asli tetap bertuliskan “Ruang 14”."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Workspaces"
+  - "Link folder"
+exercise: true
 ---

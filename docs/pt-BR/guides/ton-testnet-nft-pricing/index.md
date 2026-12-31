@@ -11,10 +11,16 @@ description: "Rede de testes da TON · O preço agendado substitui a base no per
 steps:
   - "Escolha regras gerais ou por arte e decida se o lote inclui emissões anteriores."
   - "Confira horários locais, preços e vagas na prévia de cada faixa."
-  - "Salve e abra novamente. Editar mantém o progresso. Transferências e revendas não contam como cunhagens."
+  - "A cunhagem a preço zero conta para a faixa. Resgatar um emblema comum, transferir ou revender não conta. Aguarde os pedidos pendentes antes de mudar a forma de contagem."
 question: "Posso editar no Mini App?"
 tip: "Confira as regras da coleção disponível. Alterar preços não migra uma edição antiga."
-example: "Com base vigente de 8, lote de 6 e promoção de 7, aplica-se 6 enquanto houver vagas."
+example: "A promoção por 2 termina às 14h. Se o valor normal é 4 e a faixa atual vale 3, um novo pedido às 14h fixa o preço em 3. Alterar só o preço mantém a contagem da faixa."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Manage pricing"
+  - "Include previous mints"
+  - "Preview prices"
+web_labels: true
+verify: true
 ---

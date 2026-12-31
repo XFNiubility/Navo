@@ -14,7 +14,11 @@ steps:
   - "Onaydan sonra koleksiyon durumuna ve alıcının sayfasına bakın."
 question: "Fiyat sıfırsa bakiye gerekir mi?"
 tip: "Ağ ücreti ve işlem avansı gerekebilir."
-example: "Ücretsiz etkinlikte normal rozeti verip yükseltmeyi sonraya bırakabilirsiniz."
+example: "Mezunlar buluşmasında cüzdanı olmayanlar da rozet alabilsin diye isteğe bağlı yükseltmeyi seçin. Doğrudan NFT basımı fiyat sıfır olsa bile cüzdan gerektirir."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Allow NFT upgrades"
+  - "Direct mint"
+web_labels: true
 ---

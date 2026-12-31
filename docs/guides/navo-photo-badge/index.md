@@ -9,7 +9,7 @@ title: "Make a photo badge and repair the cutout in Navo"
 short: "Photo cutouts"
 description: "The original and edit strokes stay on the editing device. Confirming a cutout uploads the finished image. A design with its background kept uploads at issue time."
 steps:
-  - "Choose a photo and position the subject inside the frame. Adjust each design separately in a batch."
+  - "On the badge site, frame each photo separately. With several designs, open Adjust photo for each. For a cutout, Done uploads the finished image."
   - "Zoom in and erase unwanted areas. Restore missing details or choose to keep the background."
   - "Check the finished preview. Before issuing, review any visible bystanders or identifying details in backgrounds."
 question: "Why is the picture missing on another device?"
@@ -18,4 +18,10 @@ example: "Restore a missing bicycle spoke at high zoom, then shrink the preview 
 search_terms: "How do I turn a photo into a badge?"
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Adjust photo"
+  - "Erase"
+  - "Restore"
+  - "Keep background"
+web_labels: true
 ---

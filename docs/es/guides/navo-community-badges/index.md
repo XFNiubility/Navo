@@ -14,8 +14,12 @@ steps:
   - "Comparte el enlace de la obra. Cada participante confirma y consulta su número en sus insignias."
 question: "¿Por qué no recibí nada al abrir el enlace?"
 tip: "Comprueba que confirmaste la solicitud y revisa los requisitos y las unidades restantes."
-example: "Para una ruta de 30 ciclistas, prueba la página con uno de ellos antes de compartirla con todos."
+example: "Si emites 30 insignias para una salida en bici, abrir el enlace deja las 30 disponibles. Cuando la primera persona reclame la suya, quedarán 29."
 hub: true
 published_on: "2026-12-21"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Badge Center"
+  - "Create a badge"
+  - "Preview and issue"
 ---

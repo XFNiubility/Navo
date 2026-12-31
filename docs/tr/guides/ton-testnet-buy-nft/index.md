@@ -14,7 +14,12 @@ steps:
   - "Onaydan sonra siparişle cüzdanı karşılaştırın ve numaranın yeni sahibini doğrulayın."
 question: "İadeyi nerede görürüm?"
 tip: "Alıcı avansı iadesini ve ağ ücretini makbuzda ayrı kontrol edin."
-example: "Cüzdan tutarı afişten farklıysa imzadan önce ayrıntıları inceleyin."
+example: "Avans iadesi görünüyorsa sipariş numarasını kontrol edin ve iadenin aynı cüzdana geldiğini doğrulayın. Satıcıya yapılan ödeme ayrı bir işlemdir."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Buy"
+  - "Execution refund received"
+web_labels: true
+verify: true
 ---

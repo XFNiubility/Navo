@@ -14,7 +14,11 @@ steps:
   - "Reopen the task to check the model. Select Use Telegram default to undo an override."
 question: "Why did automatic replies stop after a model change?"
 tip: "Check the rules for each chat again. Confirm the device and audience before restoring automatic sending."
-example: "Changing the model for drafts lets you try a different writing style while keeping your existing model for briefings."
+example: "If the model changed in a new conversation but summaries still use the old one, check the override for Summaries. Unread briefings have their own setting too."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Advanced · Task models"
+  - "Use Telegram default"
+verify: true
 ---

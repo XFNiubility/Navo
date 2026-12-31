@@ -14,7 +14,12 @@ steps:
   - "Pindai dari ponsel lain lalu pastikan edisi, batas waktu dan stok."
 question: "Bagaimana jika animasi tidak tampil?"
 tip: "Simpan poster PNG statis dan uji ulang kode."
-example: "Coba hasil cetak dari jarak peserta akan berdiri."
+example: "Kedua acara bernama “Gowes Malam”. Pindai contoh cetak dari tempat peserta mengantre, lalu cocokkan ID pendeknya. Jika yang terbuka kartu peserta, ganti dengan kode QR acara."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Poster"
+  - "Save poster"
+web_labels: true
+exercise: true
 ---

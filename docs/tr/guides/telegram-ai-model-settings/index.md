@@ -14,7 +14,11 @@ steps:
   - "Kendi deneme mesajlarınızla iki görevi çalıştırıp isteklerin nereye gittiğine bakın."
 question: "Otomatik yanıt neden durdu?"
 tip: "Değişiklikten sonra sohbet kurallarını inceleyin. Göndermeyi açmadan önce cihazı ve alıcıları doğrulayın."
-example: "Özetlerde eski seçime dönmek için Telegram varsayılanını kullan seçeneğini işaretleyin."
+example: "Yeni sohbette modeli değiştirdiğiniz hâlde özetlerde eskisi çalışıyorsa Summaries ayarına bakın. Okunmamış mesajların modeli Unread briefings altında ayrı seçilir."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Advanced · Task models"
+  - "Use Telegram default"
+verify: true
 ---

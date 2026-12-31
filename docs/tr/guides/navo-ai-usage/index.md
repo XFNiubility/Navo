@@ -14,7 +14,11 @@ steps:
   - "Gerekirse duraklatın. Devam edince kısa bir isteği sağlayıcı kaydıyla karşılaştırın."
 question: "Fiyat yoksa ücretsiz mi?"
 tip: "Hayır. Tahmin için fiyat gerekir. Sayaç günlük harcama sınırı koymaz."
-example: "Model listesi almak ve sohbet başlığı üretmek ek istek oluşturabilir."
+example: "Tek sorudan sonra sohbet başlığı için ikinci bir istek görebilirsiniz. Her satırdaki modeli karşılaştırın. Fiyatı eksik olan satırın tutarı hesaplanamaz."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Requests today"
+  - "Statistics"
+verify: true
 ---

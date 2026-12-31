@@ -14,7 +14,10 @@ steps:
   - "Dosyayı kaydedin, geri dönüp seçin ve kırpmayı küçük boyutta inceleyin."
 question: "Neden eski resim duruyor?"
 tip: "Geri dönmek dosyayı değiştirmez. Kaydettiğiniz görseli seçin."
-example: "Ortada turuncu bir bisiklet zili olan yazısız bir görsel deneyin."
+example: "“Kare beyaz zeminde turuncu bisiklet zili, kolun çevresinde boşluk kalsın, yazı olmasın” diye deneyin. Küçük görünümde kol kesilirse kırpma çerçevesini genişletin."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Create in AI Assistant"
+exercise: true
 ---

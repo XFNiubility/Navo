@@ -14,7 +14,7 @@ steps:
   - "Confira as últimas correções no histórico. Para ampliar a consulta, escolha 24 horas ou 7 dias."
 question: "E se não havia mensagens não lidas?"
 tip: "O Navo não inclui mensagens antigas por conta própria. Escolha o período. Mensagens protegidas ou expiradas podem ficar de fora."
-example: "Se mudaram o ponto de encontro depois do almoço, confirme qual ponte vale na mensagem mais recente."
+example: "Você está saindo de casa e o resumo só fala do almoço. O aviso da mudança já tinha sido lido três horas antes. Volte às últimas 24 horas para conferir o encontro às 8h30 no portão leste."
 search_terms: "Como resumir as mensagens não lidas de um grupo no Telegram?"
 illustration: "Exemplo do Navo 4.3.4 com dados fictícios"
 timeline:
@@ -28,4 +28,7 @@ timeline:
 message_scope: true
 published_on: "2026-12-15"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Unread briefing"
+  - "Chat summary"
 ---

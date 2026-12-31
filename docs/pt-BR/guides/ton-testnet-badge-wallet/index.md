@@ -14,8 +14,12 @@ steps:
   - "Volte à conta de origem e confira o endereço completo."
 question: "Desvincular move os ativos?"
 tip: "O vínculo por si só não transfere fundos nem altera o titular do NFT. Os testes na rede pública de testes usaram o site e uma versão privada para iPhone. Confira o que está disponível na versão da loja."
-example: "Se alternou entre duas contas do Telegram, volte àquela que iniciou o pedido."
+example: "Se você começou na conta A e o Telegram abriu a B, volte para a A. Mesmo que os nomes sejam iguais, compare o endereço completo no Navo com o da carteira."
 hub: true
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Wallet"
+  - "Connect test wallet"
+web_labels: true
 ---

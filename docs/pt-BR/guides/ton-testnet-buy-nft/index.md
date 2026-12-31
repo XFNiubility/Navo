@@ -14,8 +14,13 @@ steps:
   - "Após confirmar, compare o pedido com a carteira e confira o novo titular."
 question: "Como identificar o valor devolvido?"
 tip: "Confira no recibo a devolução do adiantamento ao comprador e a taxa de rede separadamente."
-example: "Se o cartaz diz 5 e a carteira mostra outro valor, confira a composição antes de assinar."
+example: "Se houver devolução do adiantamento, confira o número do pedido e se o valor voltou à carteira que fez o pagamento. O crédito ao vendedor é outro lançamento."
 search_terms: "Por que o valor na carteira é maior que o preço do NFT na rede de testes da TON?"
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Buy"
+  - "Execution refund received"
+web_labels: true
+verify: true
 ---

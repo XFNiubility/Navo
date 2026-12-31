@@ -14,7 +14,10 @@ steps:
   - "Reopen the draft, select the saved picture and preview the circular crop and any animation."
 question: "Why is the old picture still there?"
 tip: "Returning from the assistant does not replace artwork automatically. Check the saved file and select it in the editor."
-example: "Try “A single orange bicycle bell, centered in a square, wide margins, no lettering.” The margin leaves room for cropping."
+example: "Try “Orange bicycle bell on a square white background. Leave space around the handle. No lettering.” Shrink the result to badge size. If the handle disappears, crop less tightly."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Create in AI Assistant"
+exercise: true
 ---

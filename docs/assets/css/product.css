@@ -499,3 +499,8 @@ body:has(.language-sheet[open]) { overflow:hidden; }
 .topic-index summary { cursor:pointer; font-weight:600; }
 .topic-index nav { display:grid; gap:.7rem; margin-top:.9rem; }
 .trail,.chapter,.catalog a,.chapters a,.turn-page a { overflow-wrap:anywhere; }
+
+.chapter .guide-labels { display:flex; flex-wrap:wrap; align-items:baseline; gap:.35rem .55rem; }
+.guide-labels bdi { color:var(--navo-ink); background:var(--mist); border-radius:.4rem; padding:.1rem .4rem; max-width:100%; }
+.chapter .conversation > .example-note { margin:1rem 0 0; max-width:none; padding:0; font-size:1rem; background:none; box-shadow:none; }
+.chapter [lang="en"], .chapter .guide-version bdi { unicode-bidi:isolate; }

@@ -14,8 +14,12 @@ steps:
   - "Di perangkat baru, pastikan akun sama, pulihkan lalu tinjau catatan yang digabung."
 question: "Apakah pemulihan mengaktifkan balasan otomatis?"
 tip: "Pemulihan hanya menggabungkan catatan. Periksa aturan dan perangkat terpisah. Simpan berkas asli jika sandi atau akun gagal diverifikasi."
-example: "Cari catatan kerja bertanggal tertentu sebelum menghapus salinan lama."
+example: "Sebelum mencadangkan, tambahkan catatan “Konfirmasi ruang 14” pada ringkasan uji. Setelah dipulihkan, cari obrolan di daftar catatan dan buka kembali catatannya."
 message_scope: true
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Telegram records"
+  - "Encrypted backup"
+  - "Restore records"
 ---

@@ -14,8 +14,11 @@ steps:
   - "Keep the search results available. Compare the answer against the original messages, especially later corrections."
 question: "Do I need AI to find the original message?"
 tip: "Open the result directly. If the analysis option is missing, check your build and the Telegram task settings."
-example: "A test booking moves from the small hall to the main hall on Thursday. Selecting only Tuesday’s note hides the change."
+example: "In your own test thread, write “Room 12, Tuesday” and then “Correction — room 14, still Tuesday.” Search for “room” and select both messages. Only the room should change in the answer."
 message_scope: true
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Search analysis"
+exercise: true
 ---

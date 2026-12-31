@@ -14,7 +14,12 @@ steps:
   - "Espere o anúncio ficar disponível para compra e só então compartilhe o link de venda."
 question: "Por que há duas confirmações?"
 tip: "O fluxo pode exigir uma segunda confirmação. Confira cada pedido e o estado do anúncio antes de continuar. A venda pública pode aparecer no mercado. A venda por link fica fora da lista, mas quem receber o link pode abrir o anúncio."
-example: "Abra o link em outra sessão para conferir o preço e o número anunciados."
+example: "Mandar o link de venda a um amigo não reserva o número para ele. Quem receber um encaminhamento também pode abrir o anúncio. O QR do evento leva à página de resgate."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Public"
+  - "Link only"
+  - "Share sale link"
+web_labels: true
 ---

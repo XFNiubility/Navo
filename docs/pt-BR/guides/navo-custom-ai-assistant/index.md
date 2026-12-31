@@ -14,7 +14,10 @@ steps:
   - "Abra uma conversa nova com cada um e compare os resultados da mesma frase."
 question: "O que pode mudar uma resposta?"
 tip: "Confira histórico, modelo e cartões de instruções ativos. Repita em uma conversa vazia."
-example: "O revisor mantém “saída às 7h” em português. O tradutor deve entregar a versão no idioma escolhido."
+example: "Digite “O arquivo chegou à dois dias no Navo”. O revisor deve corrigir “à” para “há”. Na tradução, o nome Navo deve continuar igual."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Assistant Quick Phrase"
+exercise: true
 ---

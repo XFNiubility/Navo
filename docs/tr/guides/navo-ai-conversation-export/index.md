@@ -14,7 +14,10 @@ steps:
   - "Biçimi seçip önizlemede gerekçeleri, kaynakları, ekleri ve son satırı inceleyin."
 question: "Görselden sohbeti geri yükleyebilir miyim?"
 tip: "Görsel okumak içindir. Düzenlemeyi sürdürmek için veri yedeğini kullanın."
-example: "Kesinleşen gezi planında vazgeçtiğiniz rotanın yer almadığını doğrulayın."
+example: "Otelin adını arayın. Önizlemede iptal edilen rota da varsa doğru dala dönüp seçimi düzeltin. Dışa aktarılan görüntüde son durağın göründüğünden emin olun."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Minimap"
+  - "Search minimap"
 ---

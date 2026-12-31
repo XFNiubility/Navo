@@ -14,7 +14,12 @@ steps:
   - "Lihat stok tiap desain. Anggap angka kunjungan harian sebagai perkiraan."
 question: "Apakah angka berbagi berarti pesan terkirim?"
 tip: "Yang dihitung adalah pembukaan panel berbagi. Pengiriman tidak terkonfirmasi."
-example: "Satu desain bisa habis meski total stok masih tersedia."
+example: "Panitia membuka panel berbagi tiga kali, tetapi hanya sekali mengirim tautan. Statistik bisa mencatat tiga kali berbagi."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Event QR and live display"
+  - "Open live view"
+web_labels: true
+verify: true
 ---

@@ -14,7 +14,7 @@ steps:
   - "Pick a time range if you need earlier context. Check the latest correction in the original conversation."
 question: "What if nothing was unread when I opened the chat?"
 tip: "Navo does not silently switch to older history. Select a time range yourself. Expired or protected messages may be unavailable."
-example: "If lunch is the only new question, the unread briefing may miss a change of venue. Check the earlier discussion before leaving home."
+example: "Two people leave home with different plans. One read the update three hours ago and only sees the lunch question now. The other checks the last 24 hours and heads straight to the east gate for 08:30."
 illustration: "Navo 4.3.4 interface preview with fictional data"
 timeline:
   - "Read 2 days ago"
@@ -27,4 +27,7 @@ timeline:
 message_scope: true
 published_on: "2026-12-15"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Unread briefing"
+  - "Chat summary"
 ---

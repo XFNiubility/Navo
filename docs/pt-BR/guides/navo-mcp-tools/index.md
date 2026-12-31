@@ -14,7 +14,11 @@ steps:
   - "Experimente uma consulta simples, recuse uma ação e confira o resultado. Desconecte e revogue o acesso ao terminar."
 question: "Onde reviso o acesso no celular?"
 tip: "Com a conversa aberta, confira as ferramentas e a seção Dados e privacidade."
-example: "Comece consultando uma lista de teste antes de permitir alterações."
+example: "Peça à ferramenta de arquivos os nomes de dois PDFs de teste. Se surgir um pedido para renomear um deles, recuse e confira a ferramenta e os parâmetros."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Add MCP"
+  - "MCP Servers"
+exercise: true
 ---

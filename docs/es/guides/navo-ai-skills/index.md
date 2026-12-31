@@ -14,7 +14,11 @@ steps:
   - "Prueba un ejemplo en la conversación y desactívala cuando termines."
 question: "¿Pide acceso a documentos?"
 tip: "Comprueba qué carpetas necesita y rechaza accesos sin una finalidad clara."
-example: "Reserva la revisión de titulares para el corrector."
+example: "Prueba una habilidad que avise si un titular supera las diez palabras. Dale uno de doce al asistente de corrección y comprueba que la habilidad sigue desactivada para el de traducción."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Skills"
+  - "Import skill"
+exercise: true
 ---

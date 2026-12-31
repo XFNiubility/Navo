@@ -14,7 +14,12 @@ steps:
   - "Review the claim preview and available quantities. Count separate designs independently from animation options."
 question: "Why is random selection unavailable?"
 tip: "Direct NFT issuance with different prices uses recipient choice so the price is visible before claiming."
-example: "Gold, silver and bronze with 1, 3 and 6 copies total 10. One of each reduces the total to 3."
+example: "One gold, three silver and six bronze badges make ten. Once the gold is gone, nine can still be claimed, all silver or bronze."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Add design"
+  - "Choice"
+  - "Random"
+web_labels: true
 ---

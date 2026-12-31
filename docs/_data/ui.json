@@ -66,7 +66,12 @@
     "aiScope": "Use only your own test text. The model provider may receive it. Device verification does not grant permission to process other people’s messages. Check Telegram’s restrictions before continuing.",
     "badgeLegacy": "On Android 4.3.3, group owners start in Manage group → Community badges. The group membership rule applies to that older flow.",
     "marketScope": "Test accounts only. Market orders require the website or an enabled Navo build. The Mini App market is read-only.",
-    "telegramTerms": "Telegram terms"
+    "telegramTerms": "Telegram terms",
+    "appLabels": "In Navo",
+    "webLabels": "On the badge site",
+    "releases": "Published versions",
+    "testExample": "Try it yourself",
+    "appCheck": "What to check"
   },
   "zh-CN": {
     "language": "选择语言",
@@ -135,7 +140,12 @@
     "aiScope": "请只用自拟测试内容。模型服务商可能收到这些文字。设备验证无法替他人授权处理消息，操作前请核对 Telegram 的使用限制。",
     "badgeLegacy": "Android 4.3.3 的群主入口在「管理群 → 社群徽章」。旧版群徽章需按原入群条件领取。",
     "marketScope": "仅限测试账号。市场交易需使用网站或已开放交易的 Navo 版本，Mini App 市场只读。",
-    "telegramTerms": "Telegram 条款"
+    "telegramTerms": "Telegram 条款",
+    "appLabels": "Navo 界面选项",
+    "webLabels": "徽章网站选项",
+    "releases": "已发布版本",
+    "testExample": "动手试试",
+    "appCheck": "核对结果"
   },
   "ru": {
     "language": "Выберите язык",
@@ -204,7 +214,12 @@
     "aiScope": "Используйте только собственный тестовый текст. Его может получить поставщик модели. Проверка устройства не даёт права обрабатывать чужие сообщения. Сверьтесь с правилами Telegram.",
     "badgeLegacy": "На Android 4.3.3 владелец открывает управление группой и выбирает значки сообщества. Для получения такого значка нужно состоять в группе.",
     "marketScope": "Только для участников теста. Для сделок нужен сайт или сборка Navo с доступом к рынку. В Mini App доступен только просмотр рынка.",
-    "telegramTerms": "Условия Telegram"
+    "telegramTerms": "Условия Telegram",
+    "appLabels": "В Navo на английском",
+    "webLabels": "На сайте значков на английском",
+    "releases": "Выпущенные версии",
+    "testExample": "Попробуйте сами",
+    "appCheck": "Как проверить результат"
   },
   "es": {
     "language": "Elegir idioma",
@@ -273,7 +288,12 @@
     "aiScope": "Usa solo textos de prueba propios. El proveedor del modelo puede recibirlos. Verificar el dispositivo no autoriza el tratamiento de mensajes ajenos. Revisa las restricciones de Telegram.",
     "badgeLegacy": "En Android 4.3.3, el propietario entra en Administrar grupo y elige las insignias de la comunidad. Para reclamarlas hay que pertenecer al grupo.",
     "marketScope": "Solo para cuentas de prueba. El mercado admite operaciones en la web y en versiones habilitadas de Navo. En la Mini App solo se puede consultar.",
-    "telegramTerms": "Condiciones de Telegram"
+    "telegramTerms": "Condiciones de Telegram",
+    "appLabels": "En Navo en inglés",
+    "webLabels": "En la web de insignias en inglés",
+    "releases": "Versiones publicadas",
+    "testExample": "Pruébalo",
+    "appCheck": "Qué comprobar"
   },
   "pt-BR": {
     "language": "Escolha o idioma",
@@ -342,7 +362,12 @@
     "aiScope": "Use apenas textos de teste seus. O provedor do modelo pode recebê-los. Verificar o aparelho não autoriza processar mensagens de terceiros. Confira as restrições do Telegram.",
     "badgeLegacy": "No Android 4.3.3, o dono do grupo acessa Gerenciar grupo e escolhe os emblemas da comunidade. Para resgatar esse tipo de emblema, é preciso participar do grupo.",
     "marketScope": "Apenas para contas de teste. Negocie pelo site ou por uma versão habilitada do Navo. No Mini App, o mercado é só para consulta.",
-    "telegramTerms": "Termos do Telegram"
+    "telegramTerms": "Termos do Telegram",
+    "appLabels": "No Navo em inglês",
+    "webLabels": "No site de emblemas em inglês",
+    "releases": "Versões publicadas",
+    "testExample": "Faça o teste",
+    "appCheck": "Confira o resultado"
   },
   "ar": {
     "language": "اختر اللغة",
@@ -411,7 +436,12 @@
     "aiScope": "استخدم نصوصًا تجريبية من كتابتك فقط. قد يتلقاها مزود النموذج. التحقق من الجهاز لا يمنح إذنًا بمعالجة رسائل الآخرين. راجع قيود تيليجرام.",
     "badgeLegacy": "في إصدار أندرويد 4.3.3 يفتح المالك إدارة المجموعة ثم شارات المجتمع. يشترط الحصول على هذه الشارات القديمة الانضمام إلى المجموعة.",
     "marketScope": "لحسابات الاختبار فقط. تتاح المعاملات عبر الموقع أو نسخة Navo المفعّل فيها السوق. السوق في التطبيق المصغّر للعرض فقط.",
-    "telegramTerms": "شروط تيليجرام"
+    "telegramTerms": "شروط تيليجرام",
+    "appLabels": "خيارات Navo بالإنجليزية",
+    "webLabels": "خيارات موقع الشارات بالإنجليزية",
+    "releases": "الإصدارات المنشورة",
+    "testExample": "جرّب بنفسك",
+    "appCheck": "التحقق من النتيجة"
   },
   "fa": {
     "language": "انتخاب زبان",
@@ -480,7 +510,12 @@
     "aiScope": "فقط از متن آزمایشی خودتان استفاده کنید. ممکن است سرویس مدل آن را دریافت کند. تأیید دستگاه مجوز پردازش پیام دیگران نیست. محدودیت‌های تلگرام را بررسی کنید.",
     "badgeLegacy": "در اندروید 4.3.3 مالک از «مدیریت گروه» وارد نشان‌های انجمن می‌شود. برای دریافت این نشان‌های قدیمی عضویت در گروه لازم است.",
     "marketScope": "فقط برای حساب‌های آزمایشی. معامله از طریق سایت یا نسخهٔ دارای بازار Navo ممکن است. بازار در مینی‌اپ فقط قابل مشاهده است.",
-    "telegramTerms": "شرایط تلگرام"
+    "telegramTerms": "شرایط تلگرام",
+    "appLabels": "گزینه‌های انگلیسی Navo",
+    "webLabels": "گزینه‌های انگلیسی سایت نشان‌ها",
+    "releases": "نسخه‌های منتشرشده",
+    "testExample": "خودتان امتحان کنید",
+    "appCheck": "بررسی نتیجه"
   },
   "tr": {
     "language": "Dil seçin",
@@ -549,7 +584,12 @@
     "aiScope": "Yalnızca kendi deneme metninizi kullanın. Model sağlayıcısı metni alabilir. Cihaz doğrulaması başkalarının mesajlarını işleme izni vermez. Telegram kurallarını inceleyin.",
     "badgeLegacy": "Android 4.3.3 sürümünde grup sahibi Grubu yönet bölümünden topluluk rozetlerine girer. Bu eski rozetleri almak için gruba üye olmak gerekir.",
     "marketScope": "Yalnızca test hesapları içindir. İşlemler siteden veya pazarın açık olduğu Navo sürümünden yapılır. Mini App içinde pazar yalnızca görüntülenebilir.",
-    "telegramTerms": "Telegram koşulları"
+    "telegramTerms": "Telegram koşulları",
+    "appLabels": "Navo’nun İngilizce menüsünde",
+    "webLabels": "Rozet sitesinin İngilizce menüsünde",
+    "releases": "Yayımlanan sürümler",
+    "testExample": "Siz de deneyin",
+    "appCheck": "Sonucu kontrol edin"
   },
   "id": {
     "language": "Pilih bahasa",
@@ -618,7 +658,12 @@
     "aiScope": "Gunakan hanya teks uji buatan sendiri. Penyedia model dapat menerimanya. Verifikasi perangkat tidak memberi izin untuk memproses pesan orang lain. Periksa batasan Telegram.",
     "badgeLegacy": "Di Android 4.3.3, pemilik grup membuka Kelola grup lalu Lencana komunitas. Penerima lencana versi lama harus menjadi anggota grup.",
     "marketScope": "Khusus akun uji. Transaksi tersedia di situs atau versi Navo dengan akses pasar. Pasar di Mini App hanya bisa dilihat.",
-    "telegramTerms": "Ketentuan Telegram"
+    "telegramTerms": "Ketentuan Telegram",
+    "appLabels": "Menu Navo dalam bahasa Inggris",
+    "webLabels": "Menu situs lencana dalam bahasa Inggris",
+    "releases": "Versi yang sudah dirilis",
+    "testExample": "Coba sendiri",
+    "appCheck": "Periksa hasilnya"
   },
   "ja": {
     "language": "言語を選択",
@@ -687,6 +732,11 @@
     "aiScope": "自作のテスト文だけを使ってください。モデルの提供元に送られる場合があります。端末の認証だけでは他人のメッセージを処理する許可は得られません。Telegram の制限をご確認ください。",
     "badgeLegacy": "Android 4.3.3 ではグループの所有者がグループ管理からコミュニティバッジを開きます。この旧方式での受け取りには参加が必要です。",
     "marketScope": "テストアカウント専用です。売買にはサイトまたは市場機能を有効にした Navo が必要です。ミニアプリの市場は閲覧専用です。",
-    "telegramTerms": "Telegram の利用規約"
+    "telegramTerms": "Telegram の利用規約",
+    "appLabels": "Navo の英語表示",
+    "webLabels": "バッジサイトの英語表示",
+    "releases": "公開済みのバージョン",
+    "testExample": "試してみる",
+    "appCheck": "結果の確認"
   }
 }

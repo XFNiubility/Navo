@@ -14,7 +14,12 @@ steps:
   - "Scan from a second device. Confirm it opens the intended work and check the remaining supply before printing."
 question: "What if video export fails?"
 tip: "Browser encoding support and desktop tools vary. Use a static PNG or the design link as a fallback."
-example: "Two rides have the same name. Print the date underneath the code and verify the edition ID when testing."
+example: "Both rides are called Night Ride. Scan the printed QR code from the queue and match the short ID to this week’s ride. A rider’s numbered card opens a different page."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Poster"
+  - "Save poster"
+web_labels: true
+exercise: true
 ---

@@ -14,7 +14,10 @@ steps:
   - "Salve o resultado, volte ao editor e selecione o arquivo. Confira o recorte em tamanho pequeno."
 question: "Por que ainda vejo a imagem anterior?"
 tip: "Voltar ao editor não troca o arquivo. Escolha a imagem salva no aparelho."
-example: "Tente uma campainha laranja de bicicleta, centralizada e sem letras."
+example: "Tente “Campainha laranja de bicicleta em fundo branco quadrado, com espaço em volta da alavanca e sem letras”. Se a alavanca sumir na miniatura, aumente a área do recorte."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Create in AI Assistant"
+exercise: true
 ---

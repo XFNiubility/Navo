@@ -14,7 +14,12 @@ steps:
   - "Reuse the work for the next edition. Recheck supply, audience, deadline and listing status before sending the new link."
 question: "Why isn’t my new edition in the gallery?"
 tip: "A reused edition starts unlisted. Check eligibility and listing status on the new work."
-example: "If last week’s posters are still on display, pause the old run before opening this week’s claims."
+example: "Last Saturday’s poster is still on the wall. Pause claims on that edition and scan the old poster again. For this Saturday, print the QR code from the new edition."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Pause"
+  - "Resume"
+  - "New edition"
+web_labels: true
 ---

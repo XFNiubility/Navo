@@ -14,8 +14,12 @@ steps:
   - "Recipients open that link, check the account and available designs, and confirm. Find the number in My badges."
 question: "Why didn’t opening the link add a badge?"
 tip: "Viewing a design is separate from claiming it. Check eligibility, remaining copies and the deadline."
-example: "For a ride with 30 attendees, ask one rider to check the claim page before distributing the same link to the group."
+example: "If you issue 30 badges for a ride, opening the link leaves all 30 available. Once the first rider claims one, there are 29 left."
 hub: true
 published_on: "2026-12-21"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Badge Center"
+  - "Create a badge"
+  - "Preview and issue"
 ---

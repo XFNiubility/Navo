@@ -14,7 +14,11 @@ steps:
   - "Uji pada obrolan baru. Pengaturan memori otomatis dapat menambah permintaan."
 question: "Apakah mode sementara mengabaikan memori?"
 tip: "Mode ini mencegah pencatatan baru tetapi dapat membaca entri sebelumnya."
-example: "Jika jawaban masih memakai mil, cari aturan satuan yang dipicu kata “perjalanan”."
+example: "Tanyakan seberapa jauh 5 km, lalu ulangi dengan kata “pendakian”. Jika satuan mil hanya muncul di jawaban kedua, periksa entri buku dunia yang dipicu kata tersebut."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Memory"
+  - "World Book"
+exercise: true
 ---

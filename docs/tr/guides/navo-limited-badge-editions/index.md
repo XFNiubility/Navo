@@ -14,7 +14,12 @@ steps:
   - "Alım önizlemesinde her tasarımın kalanını animasyonlardan ayrı sayın."
 question: "Rastgele seçenek neden yok?"
 tip: "Farklı fiyatlı doğrudan NFT basımında alıcı fiyatı görüp seçer."
-example: "Bir altın, üç gümüş ve altı bronz toplam on eder. Her birinden bir tane olursa üç eder."
+example: "Bir altın, üç gümüş ve altı bronz rozet toplam on eder. İlk kişi altını alırsa geriye dokuz rozet kalır. Sonrakiler yalnızca gümüş veya bronz seçebilir."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Add design"
+  - "Choice"
+  - "Random"
+web_labels: true
 ---

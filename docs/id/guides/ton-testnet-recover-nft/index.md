@@ -14,7 +14,13 @@ steps:
   - "Segarkan bukti dan pastikan nomor kembali. Jaga kerahasiaan berkas pemulihan."
 question: "Bisa memakai dompet lain?"
 tip: "Kembali ke dompet yang memasang penawaran dan cocokkan alamat pesanan. Sebagian jalur pemulihan hanya diuji dengan simulasi tanda tangan. Jika status belum jelas, simpan nomor pesanan dan hindari tanda tangan ulang."
-example: "Penawaran sudah hilang dari daftar pun perlu dicek di dompet."
+example: "Jika kontrak penitipan sudah dibuat tetapi NFT belum masuk, cari “Resume listing”. Jika NFT sudah masuk tetapi penawaran belum aktif, cari “Recover NFT” di situs."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Resume listing"
+  - "Cancel and return NFT"
+  - "Recover NFT"
+web_labels: true
+verify: true
 ---

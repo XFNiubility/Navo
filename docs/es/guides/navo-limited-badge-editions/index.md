@@ -14,7 +14,12 @@ steps:
   - "Revisa la suma y la disponibilidad antes de publicar."
 question: "¿Por qué no aparece el reparto aleatorio?"
 tip: "Con NFT directos de precios distintos el destinatario elige para ver el precio."
-example: "Una de oro, tres de plata y seis de bronce suman diez. Una de cada tipo suma tres."
+example: "Una insignia de oro, tres de plata y seis de bronce suman diez. Si la primera persona se lleva la de oro, aún quedan nueve, todas de plata o bronce."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Add design"
+  - "Choice"
+  - "Random"
+web_labels: true
 ---

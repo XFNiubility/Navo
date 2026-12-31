@@ -14,7 +14,13 @@ steps:
   - "Confira Meus emblemas antes de repetir um pedido interrompido."
 question: "Por que outra pessoa conseguiu?"
 tip: "Confira a lista de convidados, possíveis pausas e o saldo de cada arte."
-example: "Se um amigo mostrar o cartão 007, abra a edição para receber seu próprio número."
+example: "Um amigo enviou o cartão 007. Toque em “Claim your own” se a opção aparecer ou peça o link do evento. O número 007 continua com ele."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Numbered card"
+  - "Claim your own"
+  - "My number"
+web_labels: true
+verify: true
 ---

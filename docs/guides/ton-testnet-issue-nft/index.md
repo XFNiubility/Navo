@@ -14,7 +14,11 @@ steps:
   - "Check the collection status after confirmation. Review whether the recipient sees a free claim or minting."
 question: "Is a zero price cost-free?"
 tip: "Test network fees and advances may still apply. Enabling upgrades does not reopen expired claims."
-example: "Keep reunion badges accessible to friends without wallets by offering upgrades after ordinary claims."
+example: "For a reunion, choose an ordinary badge with optional upgrades so guests without wallets can claim one. Even at a price of zero, direct NFT minting still requires a wallet."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Allow NFT upgrades"
+  - "Direct mint"
+web_labels: true
 ---

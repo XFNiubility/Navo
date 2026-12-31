@@ -14,7 +14,10 @@ steps:
   - "Minta baris pertama dan terakhir lalu cocokkan angka dengan sumber."
 question: "Mengapa ada pratinjau tanpa jawaban?"
 tip: "Periksa jenis berkas, batas ekstraksi, izin dan kemampuan model."
-example: "Bila angka terakhir 742, cari angka itu pada hasil."
+example: "Gunakan contoh tagihan dengan “Total 742” di halaman terakhir. Jika hanya judul yang terbaca, lampirkan halaman terakhir saja untuk membedakan teks yang terpotong dari angka yang salah dibaca."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Text attachment read limit (MiB)"
+exercise: true
 ---

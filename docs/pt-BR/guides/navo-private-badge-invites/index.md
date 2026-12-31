@@ -14,8 +14,13 @@ steps:
   - "Confira a lista antes de enviar o link. Cada pessoa confirma o resgate na conta autorizada."
 question: "O código entrega o emblema?"
 tip: "Ele identifica o destinatário. A pessoa ainda precisa resgatar."
-example: "Para três organizadores, confira os três nomes antes de distribuir o link."
+example: "Envie o código de destinatário, válido por 15 minutos, só a quem emitiu o emblema. Guarde para você o código de 3 minutos usado para entrar pelo navegador."
 search_terms: "Como escolher quem pode resgatar um emblema?"
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Recipients only"
+  - "Get recipient code"
+web_labels: true
+verify: true
 ---

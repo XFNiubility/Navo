@@ -14,7 +14,10 @@ steps:
   - "Uji satu pengingat beberapa menit ke depan lalu matikan pengulangan bila perlu."
 question: "Apakah kontak menerima pesan Telegram?"
 tip: "Gunakan kirim terjadwal di dalam obrolan untuk mengirim ke kontak."
-example: "Daftar pukul sembilan bisa disiapkan lebih awal. Segarkan data saat itu jika butuh informasi terkini."
+example: "Daftar barang bawaan bisa disiapkan sebelum pengingat pukul 09.00. Untuk mengetahui apakah kereta pukul 09.00 terlambat, periksa lagi saat notifikasi muncul. Jawaban mungkin sudah dibuat lebih awal."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Scheduled tasks"
+exercise: true
 ---

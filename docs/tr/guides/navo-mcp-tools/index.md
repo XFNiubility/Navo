@@ -14,7 +14,11 @@ steps:
   - "Basit bir sorgu deneyin, bir isteği reddedip sonucu kontrol edin. Bitince bağlantıyı ve yetkiyi kaldırın."
 question: "Telefonda nereden kontrol ederim?"
 tip: "Sohbet açıkken araçlara ve Veri ve gizlilik bölümüne bakın."
-example: "Değişikliğe izin vermeden önce örnek listeyi okumayı deneyin."
+example: "Dosya aracından iki örnek PDF’nin adını listelemesini isteyin. Yeniden adlandırma izni isterse reddedin ve aracın adıyla parametrelerini kontrol edin."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Add MCP"
+  - "MCP Servers"
+exercise: true
 ---

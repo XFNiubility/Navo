@@ -14,7 +14,12 @@ steps:
   - "Tinjau daftar lalu bagikan tautan. Setiap orang mengonfirmasi lewat akun yang diizinkan."
 question: "Apakah kode langsung memberikan lencana?"
 tip: "Kode mengenali penerima. Orang tersebut tetap harus mengambil lencana."
-example: "Untuk tiga panitia, periksa ketiga nama sebelum berbagi."
+example: "Kirim kode penerima yang berlaku 15 menit hanya kepada penerbit. Jangan bagikan kode masuk peramban yang berlaku 3 menit kepada siapa pun."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Recipients only"
+  - "Get recipient code"
+web_labels: true
+verify: true
 ---

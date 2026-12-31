@@ -14,8 +14,14 @@ steps:
   - "Verifica el recibo y la titularidad. Guarda en privado el archivo de recuperación."
 question: "¿Puedo volver a vender de inmediato?"
 tip: "Espera a que se confirme la devolución. Algunas vías de recuperación solo se probaron con firmas simuladas. Si el estado no está claro, guarda el número de pedido y evita firmar de nuevo."
-example: "Si cerraste tras la primera firma, comprueba el estado antes de crear otra oferta."
+example: "Si el contrato está creado pero falta el depósito del NFT, busca «Resume listing». Si ya se depositó y la oferta no se activó, busca «Recover NFT» en la web."
 search_terms: "¿Cómo retirar de la venta un NFT en la red de prueba de TON?"
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Resume listing"
+  - "Cancel and return NFT"
+  - "Recover NFT"
+web_labels: true
+verify: true
 ---

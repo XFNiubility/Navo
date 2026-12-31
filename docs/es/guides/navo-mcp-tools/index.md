@@ -14,7 +14,11 @@ steps:
   - "Prueba una consulta inocua, recházala y comprueba el resultado. Desconecta el servicio después."
 question: "¿Dónde están los permisos en el móvil?"
 tip: "Abre primero una conversación y consulta Datos y privacidad. Revisa también la cuenta externa."
-example: "Puedes permitir una búsqueda y rechazar una modificación inesperada."
+example: "Pide a la herramienta de archivos los nombres de dos PDF de prueba. Si solicita permiso para cambiar un nombre, recházalo y revisa la herramienta y sus parámetros."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Add MCP"
+  - "MCP Servers"
+exercise: true
 ---

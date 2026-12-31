@@ -14,8 +14,11 @@ steps:
   - "Sonucu asıl mesajlarla, özellikle sonradan yapılan düzeltmelerle karşılaştırın."
 question: "Asıl mesajı görmek için model gerekir mi?"
 tip: "Sonucu doğrudan açın. Analiz seçeneği yoksa sürümü ve Telegram görev ayarlarını inceleyin."
-example: "Perşembe günü salon değiştiyse yalnızca salı günkü rezervasyonu seçmek değişikliği gizler."
+example: "Deneme sohbetine “Salı, salon 12” ve ardından “Düzeltme, aynı gün salon 14” yazın. “Salon” aramasıyla ikisini de seçin. Yalnızca numara değişmeli."
 message_scope: true
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Search analysis"
+exercise: true
 ---

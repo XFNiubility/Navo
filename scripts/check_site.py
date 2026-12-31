@@ -48,6 +48,31 @@ def check_google_tags(doc, path, public=True):
         assert init[0].find_parent("head") and "window.dataLayer" in init[0].string, path
 
 
+def check_topic(doc, path, lang, entity, catalog_text):
+    """Keep the structured article, visible worked example and searchable controls in sync."""
+    assert len(doc.select("#example")) == 1, path
+    parts = doc.select(
+        ".instructions li, #example p, #example dt, #example dd, "
+        ".chapter-tip h2, .chapter-tip > p:first-of-type"
+    )
+    body = entity["articleBody"]
+    assert len(parts) >= 6 and all(part.get_text(strip=True) in body for part in parts), path
+    for scope in doc.select("article header .scope"):
+        assert scope.find(string=True).strip() in body, path
+    for prop, key in (("published", "datePublished"), ("modified", "dateModified")):
+        times = doc.select(f'meta[property="article:{prop}_time"]')
+        assert [t["content"] for t in times] == [entity[key]], path
+    labels = doc.select(".guide-labels[data-nosnippet] bdi")
+    assert labels and len(labels) == len({el.text for el in labels}), path
+    for label in labels:
+        assert label["lang"] == ("zh-CN" if lang == "zh-CN" else "en"), path
+        assert label.text.strip() and label.text in catalog_text[path], path
+    if doc.body["data-section"] == "share":
+        alt = doc.select_one(".share-preview img")["alt"]
+        assert alt and alt == doc.select_one('meta[property="og:image:alt"]')["content"], path
+        assert alt == doc.select_one('meta[name="twitter:image:alt"]')["content"], path
+
+
 def verify(site, routes):
     sitemap = ElementTree.parse(site / "sitemap.xml")
     urls = [item.text for item in sitemap.findall(".//{*}loc")]
@@ -84,8 +109,10 @@ def verify(site, routes):
     related_guides = set()
     ton_url = "https://ton.app/app/navo"
     ton_labels = set()
+    catalog_text = {}
     for lang, root in ROOTS.items():
         catalog = read_html(site, root + routes["guides"])
+        catalog_text.update({a["href"]: a["data-match"] for a in catalog.select(".catalog a[data-match]")})
         jumps = [a["href"] for a in catalog.select(".guide-jumps a")]
         assert jumps == ["#" + h["id"] for h in catalog.select("[data-group] h2")], lang
         for hub, members in groups.items():
@@ -200,8 +227,7 @@ def verify(site, routes):
                     body = entity["articleBody"]
                     assert body not in topic_text and desc == doc.select_one("article header p").get_text(strip=True), path
                     topic_text.add(body)
-                    parts = doc.select(".instructions li, #example > p, .chapter-tip h2, .chapter-tip > p:first-of-type")
-                    assert len(parts) >= 6 and all(x.get_text(strip=True) in body for x in parts), path
+                    check_topic(doc, path, lang, entity, catalog_text)
                     assert doc.select_one(".guide-version bdi").text == "Navo 4.3.4", path
                     policy = "/zh-CN/privacy.html" if lang == "zh-CN" else "/privacy.html"
                     assert doc.select_one(f'.chapter-tip a[href="{policy}"]'), path

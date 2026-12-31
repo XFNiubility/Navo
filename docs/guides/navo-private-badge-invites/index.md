@@ -14,7 +14,12 @@ steps:
   - "Verify the authorized list before sharing the link. Each recipient must confirm using the right account."
 question: "Why did the recipient code expire?"
 tip: "Web recipient codes last 15 minutes. Ask for a fresh code from the same account and check the list again."
-example: "For three volunteers, authorize all three individually even if the event link is already in a group chat."
+example: "Send the 15-minute recipient code only to the issuer. A three-minute sign-in code pairs your browser and must stay private."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Recipients only"
+  - "Get recipient code"
+web_labels: true
+verify: true
 ---

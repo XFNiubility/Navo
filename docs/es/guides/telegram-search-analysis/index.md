@@ -14,8 +14,11 @@ steps:
   - "Contrasta el resultado con la última confirmación en el chat original."
 question: "¿Necesito IA para abrir el mensaje?"
 tip: "Pulsa el resultado para ir directamente al original."
-example: "El martes se reservó la sala pequeña y el jueves se cambió a la grande. Incluye ambas notas en la prueba."
+example: "En un chat de prueba escribe «Sala 12, martes» y luego «Corrección, sala 14, mismo día». Busca «sala» y selecciona ambos mensajes. Solo debería cambiar el número."
 message_scope: true
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Search analysis"
+exercise: true
 ---

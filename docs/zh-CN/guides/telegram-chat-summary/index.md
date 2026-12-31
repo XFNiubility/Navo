@@ -5,7 +5,7 @@ lang: "zh-CN"
 permalink: "/zh-CN/guides/telegram-chat-summary/"
 view: "summaries"
 kind: "guide"
-title: "Telegram 群聊已读了，还能查看未读简报吗？"
+title: "刚打开 Telegram 群聊就显示已读，还能生成未读简报吗？"
 short: "聊天总结"
 description: "Navo 会在本次打开聊天时记下未读范围。回顾更早的决定，可以选择最近 24 小时或 7 天的会话摘要。"
 steps:
@@ -14,7 +14,7 @@ steps:
   - "需要前情时手动选择 24 小时或 7 天。把结论和最后一次修改安排的原文对照。"
 question: "打开时已经没有未读怎么办？"
 tip: "未读简报不会自动改用历史消息。选择能覆盖那次讨论的时间范围，过期或禁止复制的内容可能不在结果里。"
-example: "若简报只提到订午餐，向前查看改集合地点的那条通知，再决定要转告大家什么。"
+example: "你出门前想核对集合地点，未读简报里却只有订午餐的消息。那条改地点的通知三小时前就读过了，选最近 24 小时就能找到东门 8:30 的安排。"
 search_terms: "Telegram 群刚打开就已读了，还能看未读简报吗？"
 illustration: "Navo 4.3.4 界面示例，数据为虚构"
 timeline:
@@ -28,4 +28,7 @@ timeline:
 message_scope: true
 published_on: "2026-12-15"
 last_modified_at: "2026-12-31"
+buttons:
+  - "未读简报"
+  - "会话摘要"
 ---

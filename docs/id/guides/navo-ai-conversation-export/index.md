@@ -14,7 +14,10 @@ steps:
   - "Pilih format lalu periksa penalaran, referensi, lampiran, dan baris terakhir pada pratinjau."
 question: "Bisakah gambar dipakai memulihkan percakapan?"
 tip: "Gambar untuk dibaca. Pakai cadangan data untuk melanjutkan penyuntingan."
-example: "Pastikan rute yang dibatalkan tidak muncul dalam rencana perjalanan akhir."
+example: "Cari nama hotel. Jika rute yang dibatalkan masih ada di pratinjau, kembali ke cabang yang benar dan sesuaikan pilihan. Pastikan gambar hasil ekspor memuat perhentian terakhir."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Minimap"
+  - "Search minimap"
 ---

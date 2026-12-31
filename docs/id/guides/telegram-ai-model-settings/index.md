@@ -14,7 +14,11 @@ steps:
   - "Uji keduanya dengan pesan percobaan sendiri. Periksa tujuan setiap permintaan."
 question: "Mengapa balasan otomatis berhenti?"
 tip: "Tinjau aturan tiap obrolan, perangkat dan penerima sebelum mengaktifkan pengiriman lagi."
-example: "Untuk membatalkan perubahan, pilih kembali model bawaan Telegram pada tugas ringkasan."
+example: "Jika model obrolan sudah berganti tetapi ringkasan masih memakai model lama, periksa Summaries. Ikhtisar pesan belum dibaca memiliki pengaturan sendiri di Unread briefings."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Advanced · Task models"
+  - "Use Telegram default"
+verify: true
 ---

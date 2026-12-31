@@ -14,7 +14,10 @@ steps:
   - "İkisiyle de yeni sohbet açıp aynı cümleyi deneyin."
 question: "Bugün neden farklı yanıt aldım?"
 tip: "Sohbet geçmişini, modeli ve etkin talimat kartlarını kontrol edip boş sohbette deneyin."
-example: "Düzeltmen “herkez” sözcüğünü “herkes” yapar. Çevirmen cümleyi hedef dile aktarır."
+example: "“Navo da dosyamı buldum” yazın. Düzeltmenin “Navo’da” yazmasını, çevirmenin ise Navo adını korumasını bekleyin."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Assistant Quick Phrase"
+exercise: true
 ---

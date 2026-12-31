@@ -9,7 +9,7 @@ title: "Rozet fotoğrafında eksik kenarları düzeltme"
 short: "Fotoğraf kesme"
 description: "Asıl fotoğraf ve fırça hareketleri cihazda kalır. Kesilmiş görsel onayda, arka planı korunan fotoğraf yayımlanırken yüklenir."
 steps:
-  - "Her fotoğrafta konuyu çerçeveye yerleştirin."
+  - "Sitede “Adjust photo” ile her fotoğrafı ayrı ayrı kadrajlayın. Arka planı kaldırdıysanız “Done”a dokunduğunuzda düzenlenen görüntü yüklenir."
   - "Yakınlaştırıp fazlalığı silin, eksikleri geri getirin veya arka planı koruyun."
   - "Küçük önizlemede arka plandaki yüzleri ve kişisel bilgileri kontrol edin."
 question: "Diğer cihazda fotoğraf neden yok?"
@@ -17,4 +17,10 @@ tip: "Onaysız veya arka planlı fotoğraf yüklenene kadar yereldir. İlk cihaz
 example: "Tekerleğin eksik telini düzeltip küçük görünümde siluete bakın."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Adjust photo"
+  - "Erase"
+  - "Restore"
+  - "Keep background"
+web_labels: true
 ---

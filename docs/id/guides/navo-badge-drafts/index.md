@@ -11,11 +11,17 @@ description: "Masa tujuh hari diperbarui setiap kali penyimpanan berhasil. Beber
 steps:
   - "Tunggu konfirmasi sinkronisasi dan cek peringatan foto lokal."
   - "Buka Draf dengan akun sama di pusat lencana atau bagian penerbitan situs dan Mini App."
-  - "Bandingkan waktu dan desain. Jika bentrok, periksa versi server atau simpan salinan terpisah."
+  - "Jika ada perubahan bersamaan, di Navo Anda dapat memeriksa versi server atau menyimpan salinan. Situs dan Mini App membuat salinan sendiri saat penyimpanan otomatis bentrok. Bandingkan waktunya sebelum menerbitkan."
 question: "Apakah batas pengambilan ikut bertambah?"
 tip: "Tenggat pengambilan ditentukan sendiri saat penerbitan."
 example: "Jika sampul kosong, kembali ke ponsel yang menyimpan foto."
 search_terms: "Kenapa foto di draf lencana tidak muncul di perangkat lain?"
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Create"
+  - "Drafts"
+  - "Draft synced"
+web_labels: true
+verify: true
 ---

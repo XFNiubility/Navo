@@ -14,7 +14,11 @@ steps:
   - "Yeni sohbette deneyin. Belleği otomatik düzenlemek ek istek oluşturabilir."
 question: "Geçici sohbet belleği kullanır mı?"
 tip: "Yeni kayıt yazmaz ancak mevcut bilgileri okuyabilir."
-example: "Hâlâ mil görüyorsanız “yolculuk” ile etkinleşen birim talimatına bakın."
+example: "5 km’nin uzak olup olmadığını sorun. Sonra “yürüyüş” sözcüğünü ekleyin. Yalnızca ikinci yanıtta mil görürseniz dünya kitabında bu sözcükle açılan kayda bakın."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Memory"
+  - "World Book"
+exercise: true
 ---

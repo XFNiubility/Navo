@@ -14,7 +14,13 @@ steps:
   - "中断後にもう一度操作する前に自分の一覧を確認します。"
 question: "友人だけ受け取れるのはなぜですか？"
 tip: "対象者の指定、一時停止、絵柄別の残り枚数を確認します。"
-example: "友人の007番のカードを見たら、イベントのページから自分の番号を受け取ります。"
+example: "友だちから届いたのが007番のカードなら、「Claim your own」があればそこから進みます。なければ配布リンクをもらいましょう。007番は友だちの手元に残ります。"
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Numbered card"
+  - "Claim your own"
+  - "My number"
+web_labels: true
+verify: true
 ---

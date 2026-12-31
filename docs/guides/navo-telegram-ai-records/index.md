@@ -14,8 +14,12 @@ steps:
   - "On the new device, verify the same Telegram account before restoring. Look for the entry and check your personal note."
 question: "Does restoring records enable automatic replies?"
 tip: "Restoration merges records only. Check the reply device and rules separately. Keep the original file if the account or password fails validation."
-example: "If a work briefing is missing on your phone, check the account before looking for an older backup."
+example: "Add a note such as “Check room 14” to a test summary before exporting. Back on the new device, use Find a chat or text to locate the conversation and reopen the note."
 message_scope: true
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Telegram records"
+  - "Encrypted backup"
+  - "Restore records"
 ---

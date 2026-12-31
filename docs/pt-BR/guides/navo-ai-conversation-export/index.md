@@ -14,7 +14,10 @@ steps:
   - "Escolha o formato e revise referências, raciocínio e anexos na prévia. Confira o final de imagens longas."
 question: "Posso restaurar uma conversa com a imagem?"
 tip: "O PNG serve para leitura. Use o backup de dados para continuar editando a conversa."
-example: "Ao compartilhar o roteiro final, veja se a segunda rota descartada ficou de fora."
+example: "Busque o nome do hotel. Se a prévia ainda mostrar o trajeto descartado, volte à ramificação certa e refaça a seleção. Confira se a última parada aparece na imagem."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Minimap"
+  - "Search minimap"
 ---

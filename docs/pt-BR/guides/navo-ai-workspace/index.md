@@ -14,7 +14,11 @@ steps:
   - "Peça a leitura de uma linha. Para edição, use uma cópia e retire a permissão ao terminar."
 question: "Por que o arquivo não abre?"
 tip: "Verifique a pasta ativa, a autorização do sistema e se o arquivo ainda está no mesmo lugar."
-example: "Deixe uma segunda pasta fora do espaço de trabalho e confira o caminho mostrado."
+example: "Salve “Sala 14” em pauta.txt na pasta vinculada. Peça a leitura e tente alterar o arquivo de teste. Com acesso somente para leitura, o original deve continuar com “Sala 14”."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Workspaces"
+  - "Link folder"
+exercise: true
 ---

@@ -14,7 +14,12 @@ steps:
   - "Tunggu hingga bisa dibeli lalu bagikan tautan penjualan. Periksa status penarikan setelah selesai."
 question: "Mengapa diminta dua konfirmasi?"
 tip: "Langkah kedua mungkin diperlukan. Periksa tiap permintaan dan status penawaran sebelum lanjut. Penawaran publik bisa tampil di pasar. Penawaran lewat tautan tidak masuk daftar tetapi siapa saja yang menerima tautan bisa membukanya."
-example: "Buka tautan di sesi lain untuk mengecek nomor dan harga."
+example: "Mengirim tautan penjualan kepada satu teman tidak memesan nomor itu khusus untuknya. Siapa pun yang menerima terusan tautan dapat membuka penawaran. Kode QR acara tetap menuju halaman klaim."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Public"
+  - "Link only"
+  - "Share sale link"
+web_labels: true
 ---

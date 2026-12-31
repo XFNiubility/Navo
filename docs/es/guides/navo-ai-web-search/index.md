@@ -14,7 +14,11 @@ steps:
   - "Abre la fuente pública y comprueba fechas y citas."
 question: "¿La página exige iniciar sesión?"
 tip: "Usa otra fuente pública o un extracto que puedas compartir."
-example: "El fragmento puede mostrar una fecha antigua aunque la página ya incluya una corrección."
+example: "Busca el horario de un museo y pregunta a qué hora cierra en un festivo. Comprueba el aviso de esa fecha en la página. El buscador puede mostrar solo el horario habitual."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Search Services"
+  - "Web Search"
+exercise: true
 ---

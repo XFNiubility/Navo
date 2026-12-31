@@ -14,7 +14,11 @@ steps:
   - "Comprueba el estado de la colección y la vista del destinatario."
 question: "¿El precio cero elimina los gastos?"
 tip: "Puede haber anticipos y comisiones de red. La mejora no reabre plazos vencidos."
-example: "Para invitados sin cartera conserva la opción de reclamar gratis."
+example: "Para que toda la clase pueda llevarse una insignia del reencuentro, ofrece una normal con conversión opcional. La acuñación directa requiere cartera incluso con precio cero."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Allow NFT upgrades"
+  - "Direct mint"
+web_labels: true
 ---

@@ -14,7 +14,12 @@ steps:
   - "Wait until the listing is available to buy before sharing its sale link. Check withdrawal status when finished."
 question: "Why did the wallet ask twice?"
 tip: "Some wallets or listings need separate confirmations. Check which step completed on the existing order. A public sale can appear in the market. A link-only sale stays out of the list, but anyone who receives the link can open it."
-example: "To show an offer to a friend, use the sale link. The original claim poster leads to a different action."
+example: "Sending a sale link to one friend does not reserve the number for them. Anyone they forward it to can open the listing. The original event QR code still leads to the claim page."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Public"
+  - "Link only"
+  - "Share sale link"
+web_labels: true
 ---

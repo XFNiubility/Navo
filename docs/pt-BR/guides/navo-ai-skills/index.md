@@ -14,7 +14,11 @@ steps:
   - "Faça um teste na conversa em uso e desmarque a habilidade quando terminar."
 question: "Importei o arquivo e nada mudou. Por quê?"
 tip: "Confira a ativação geral, o perfil escolhido e as opções da conversa."
-example: "Peça uma lista de compras com a habilidade de organizar por categoria e compare sem ela."
+example: "Experimente uma habilidade que sinalize títulos com mais de dez palavras. Dê um título de doze ao assistente de revisão e confira se a habilidade continua desativada no de tradução."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Skills"
+  - "Import skill"
+exercise: true
 ---

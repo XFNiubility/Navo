@@ -14,7 +14,10 @@ steps:
   - "Teste um lembrete único para daqui a alguns minutos. Desative a tarefa se não quiser repetir."
 question: "Isso agenda o envio no Telegram?"
 tip: "Para enviar uma mensagem a um contato, use o agendamento dentro da conversa."
-example: "Uma lista para as 9h pode ser preparada antes. Atualize os dados às 9h se precisar de informação daquele momento."
+example: "A lista do que levar às 9h pode ficar pronta antes. Para saber se o trem das 9h vai atrasar, consulte a situação ao receber o aviso. A resposta pode ter sido gerada mais cedo."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Scheduled tasks"
+exercise: true
 ---

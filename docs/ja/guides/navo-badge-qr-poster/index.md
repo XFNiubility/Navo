@@ -14,7 +14,12 @@ steps:
   - "別のスマホで読み取り、作品名、期限、残数を確認します。"
 question: "動きが再生されないときは？"
 tip: "静止画の PNG を保存して再度コードを試します。"
-example: "試し刷りを参加者が立つ距離から読み取ってみます。"
+example: "どちらの回も「夜のサイクリング」なら、列に並ぶ位置から試し刷りを読み取り、今回の短い ID と照合します。個人の番号入りカードが開いたら、配布用の QR コードに差し替えます。"
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Poster"
+  - "Save poster"
+web_labels: true
+exercise: true
 ---

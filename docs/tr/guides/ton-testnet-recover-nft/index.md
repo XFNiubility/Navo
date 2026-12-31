@@ -14,8 +14,14 @@ steps:
   - "Makbuzu yenileyip numaranın döndüğünü doğrulayın. Kurtarma dosyalarını gizli tutun."
 question: "Başka cüzdan kullanabilir miyim?"
 tip: "İlana koyan cüzdana dönüp sipariş adresini doğrulayın. Bazı kurtarma yolları yalnızca simüle edilen imzalarla denendi. Durum belirsizse sipariş numarasını saklayın ve tekrar imzalamayın."
-example: "İlan listeden kalksa bile cüzdana bakın."
+example: "Emanet sözleşmesi hazır ancak NFT henüz ulaşmadıysa “Resume listing” seçeneğine bakın. NFT ulaştığı hâlde ilan etkinleşmediyse sitede “Recover NFT” seçeneğini arayın."
 search_terms: "TON test ağında NFT satışını nasıl iptal edebilirim?"
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Resume listing"
+  - "Cancel and return NFT"
+  - "Recover NFT"
+web_labels: true
+verify: true
 ---

@@ -11,10 +11,16 @@ description: "Jaringan uji TON · Harga terjadwal menggantikan harga dasar dahul
 steps:
   - "Pilih aturan bersama atau per desain. Tentukan apakah cetakan terdahulu dihitung."
   - "Tinjau waktu lokal, harga dan kuota tiap tingkat."
-  - "Simpan dan buka ulang. Kemajuan tetap tersimpan. Transfer dan penjualan kembali tidak dihitung sebagai cetakan baru."
+  - "Pencetakan dengan harga nol ikut dihitung. Mengambil lencana biasa, transfer, dan penjualan kembali tidak menambah hitungan. Tunggu pesanan tertunda selesai sebelum mengubah dasar penghitungan."
 question: "Bisa mengedit di Mini App?"
 tip: "Aturan koleksi yang memenuhi syarat dapat disimpan. Migrasi lama perlu versi yang mendukung."
-example: "Jika dasar 8, tingkat 6 dan promo 7, harga 6 berlaku selama kuota ada."
+example: "Promo seharga 2 berakhir pukul 14.00. Jika harga normal 4 dan harga tingkat saat ini 3, pesanan baru tepat pukul 14.00 mengunci harga 3. Mengubah harga saja tidak mengulang hitungan."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Manage pricing"
+  - "Include previous mints"
+  - "Preview prices"
+web_labels: true
+verify: true
 ---

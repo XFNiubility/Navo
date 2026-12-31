@@ -14,7 +14,12 @@ steps:
   - "名簿を確認してリンクを送り、相手が対象のアカウントで確定します。"
 question: "コードで配布が完了しますか？"
 tip: "コードは相手を特定するためのものです。本人の受け取り操作が必要です。"
-example: "運営担当3人に渡すなら、共有前に3人の名前を照合します。"
+example: "有効期限が15分の受取人コードは発行者にだけ伝えます。ブラウザのログインに使う3分間有効のコードは、誰にも教えないでください。"
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Recipients only"
+  - "Get recipient code"
+web_labels: true
+verify: true
 ---

@@ -14,7 +14,11 @@ steps:
   - "Comprueba las palabras clave del libro de contexto y haz la prueba en otro chat."
 question: "¿Cómo lo sabe un chat temporal?"
 tip: "Puede leer recuerdos anteriores si están habilitados."
-example: "Si ahora usas kilómetros, revisa si la descripción guardada de la ruta sigue indicando millas."
+example: "Pregunta cuánto son 5 km y repite la pregunta añadiendo «sendero». Si solo entonces aparecen millas, comprueba las entradas de World Book que se activan con esa palabra."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Memory"
+  - "World Book"
+exercise: true
 ---

@@ -14,7 +14,13 @@ steps:
   - "前払い、返却、手数料を分けます。同じアドレスが複数の役割を持つ場合も別々に記録します。"
 question: "残高の変化が価格と違うのはなぜですか？"
 tip: "手数料や前払い、返却も影響します。該当する注文の記録で確認してください。"
-example: "制作者が買い戻すときの購入者への前払い返却は、制作による収入に含めません。"
+example: "テスト用 TON 40枚で再販売した場合、コントラクト上の配分は出品者38枚、制作者1枚、プラットフォーム1枚です。実際の入金は明細ごとに確認します。購入者への前払い分の返金は別枠です。"
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Seller received"
+  - "Royalty received"
+  - "Execution refund received"
+web_labels: true
+verify: true
 ---

@@ -14,7 +14,13 @@ steps:
   - "Check My badges for your number before retrying an interrupted claim."
 question: "Why can a friend claim when I can’t?"
 tip: "Check the recipient list, pause status and deadline. One design can run out while others remain."
-example: "A friend sends a card numbered 007. Follow the event’s claim link to collect your own number."
+example: "A friend shares card 007. Use Claim your own if it appears, or ask for the event link. Your friend keeps 007."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Numbered card"
+  - "Claim your own"
+  - "My number"
+web_labels: true
+verify: true
 ---

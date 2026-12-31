@@ -17,7 +17,23 @@
   {% assign chapter = site.data.chapters | where: 'view', page.view | first %}
   "articleSection": {{ ui[chapter.group] | jsonify }},
   {% if chapter.topic %}
-  "articleBody": {{ page.steps | join: ' ' | append: ' ' | append: page.example | append: ' ' | append: page.question | append: ' ' | append: page.tip | jsonify }},
+  {% assign body = page.steps | join: ' ' %}
+  {% if chapter.topic == 'T' %}
+    {% assign body = ui.marketScope | append: ' ' | append: body %}
+  {% elsif page.message_scope %}
+    {% assign body = ui.aiScope | append: ' ' | append: body %}
+  {% elsif page.view == 'badge' %}
+    {% assign body = ui.badgeLegacy | append: ' ' | append: body %}
+  {% endif %}
+  {% if page.view == 'assistant' %}
+    {% assign body = body | append: ' ' | append: ui.question | append: ' ' | append: ui.reply %}
+  {% elsif page.view == 'summaries' %}
+    {% assign timeline = page.timeline | slice: 0, 6 | join: ' ' %}
+    {% assign body = body | append: ' ' | append: timeline %}
+  {% endif %}
+  {% assign body = body | append: ' ' | append: page.example %}
+  {% if page.view == 'summaries' %}{% assign body = body | append: ' ' | append: page.timeline[6] %}{% endif %}
+  "articleBody": {{ body | append: ' ' | append: page.question | append: ' ' | append: page.tip | jsonify }},
   {% if page.message_scope %}"citation": "https://telegram.org/tos/content-licensing",{% endif %}
   {% else %}
   "citation": {% if chapter.source %}{{ chapter.source | jsonify }}{% else %}{{ snapshot | append: chapter.evidence | jsonify }}{% endif %},

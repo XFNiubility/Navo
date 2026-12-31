@@ -10,12 +10,19 @@ short: "Automatic replies"
 description: "Suggestions wait for you. A fixed reply sends your saved text. Automatic sending lets the selected model reply directly on your behalf."
 steps:
   - "Open Smart auto-reply in More or chat details. Choose manual mode to stop replies in this chat."
-  - "For a standard response, check the full fixed text. Before enabling model replies, confirm permission and the chat scope. Sending starts as soon as you enable it."
-  - "Verify the account and designated device. When changing devices, check the takeover prompt and review any failure shown for the last reply."
+  - "For a fixed reply, the same chat or topic can receive one automatic reply per 10 minutes. Model auto-send uses your quota and allows one reply every 45 seconds. Both can send as soon as you enable them."
+  - "Auto-send and fixed replies need a verified account and one designated device. In Telegram settings, open Reply device. Taking over stops the previous device. Re-enable only the chats you intend to use here."
+  - "For drafts without automatic sending, select Suggest. If no suggestion appears, check the last issue shown in the same panel."
 question: "Will Navo catch up after a device goes offline?"
 tip: "The selected device must be able to run. Expired messages are not queued for later delivery."
-example: "For “I’ll be back after 3 pm,” a fixed reply works without a model. To review each message, stay in manual mode."
+example: "A second message a minute later may get no fixed reply. In a group, check whether the sender mentioned you or replied to you in the same topic. General group traffic does not trigger a reply."
 message_scope: true
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Manual"
+  - "Suggest"
+  - "Fixed reply"
+  - "Auto-send"
+verify: true
 ---

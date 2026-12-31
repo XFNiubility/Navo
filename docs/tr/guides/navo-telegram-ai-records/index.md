@@ -14,8 +14,12 @@ steps:
   - "Yeni cihazda aynı hesabı doğrulayın, yedeği geri yükleyin ve birleştirilen notları inceleyin."
 question: "Geri yükleme otomatik yanıtı açar mı?"
 tip: "Yalnızca kayıtlar birleşir. Cihazı ve kuralları ayrıca kontrol edin. Hesap veya parola doğrulanmazsa asıl dosyayı saklayın."
-example: "Eski dosyayı silmeden önce belirli bir tarihteki iş notunu arayın."
+example: "Yedeklemeden önce deneme özetine “Salon 14’ü doğrula” notunu ekleyin. Geri yükledikten sonra kayıtlarda sohbeti arayıp notu açın."
 message_scope: true
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Telegram records"
+  - "Encrypted backup"
+  - "Restore records"
 ---

@@ -14,7 +14,12 @@ steps:
   - "Tras la confirmación comprueba el pedido y la titularidad del mismo número."
 question: "¿El vendedor ya ve la venta pero yo no?"
 tip: "Actualiza la ficha original y espera la sincronización sin volver a comprar."
-example: "Busca la devolución del anticipo antes de calcular el gasto definitivo."
+example: "Si aparece una devolución del anticipo, coteja el número de pedido y el destino con la cartera desde la que pagaste. El abono al vendedor es independiente."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Buy"
+  - "Execution refund received"
+web_labels: true
+verify: true
 ---

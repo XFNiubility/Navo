@@ -14,8 +14,12 @@ steps:
   - "開始したアカウントに戻り、アドレス全体を照合します。"
 question: "連携解除で資産が移りますか？"
 tip: "連携や解除だけで残高や NFT の持ち主は変わりません。公開テストネットでの試行にはサイトと iPhone の個人テスト版を使用しています。ストア版での提供状況は画面で確認してください。"
-example: "途中で Telegram のアカウントを変えたら最初のアカウントに戻ります。"
+example: "アカウントAで連携を始めたのに Telegram でBが開いたら、Aに戻ります。表示名が同じ場合もあるので、Navo とウォレットのアドレスを末尾まで照合してください。"
 hub: true
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Wallet"
+  - "Connect test wallet"
+web_labels: true
 ---

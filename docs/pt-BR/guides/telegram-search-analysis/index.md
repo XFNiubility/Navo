@@ -14,8 +14,11 @@ steps:
   - "Abra o resultado mais recente e compare data, autor e conteúdo com a conclusão."
 question: "Preciso da IA para consultar o original?"
 tip: "Abra o resultado diretamente. Se faltar a análise, confira a versão e a configuração de tarefas do Telegram."
-example: "Procure “reserva” para descobrir se a sala passou de 12 para 14 ou se mudou só o horário."
+example: "No teste, escreva “Terça, sala 12” e depois “Correção, sala 14 no mesmo dia”. Busque “sala” e selecione as duas mensagens. Só o número deve mudar."
 message_scope: true
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Search analysis"
+exercise: true
 ---

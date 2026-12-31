@@ -14,7 +14,11 @@ steps:
   - "Pause se necessário. Ao retomar, compare uma pergunta curta com o registro do provedor."
 question: "Sem preço significa grátis?"
 tip: "Não. O cálculo precisa dos preços e o contador não impõe limite diário de gastos."
-example: "Buscar modelos ou criar o título da conversa também pode gerar solicitações."
+example: "Uma pergunta pode gerar outra solicitação para dar título à conversa. Confira o modelo de cada registro. Sem a tarifa, não dá para calcular o custo daquele item."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Requests today"
+  - "Statistics"
+verify: true
 ---

@@ -14,7 +14,7 @@ steps:
   - "Elige el periodo y contrasta el resultado con la última corrección del grupo."
 question: "¿Y si al entrar ya estaba todo leído?"
 tip: "Elige el periodo manualmente. Navo no pasa por su cuenta al historial anterior."
-example: "Si solo ves una pregunta sobre la comida, revisa el aviso anterior que cambió el punto de encuentro."
+example: "Vas a salir y el informe solo habla de la comida. Ya habías leído el cambio de lugar hace tres horas. Al revisar las últimas 24 horas verás que la cita es a las 8:30 en la puerta este."
 illustration: "Ejemplo de Navo 4.3.4 con datos ficticios"
 timeline:
   - "Leído hace 2 días"
@@ -27,4 +27,7 @@ timeline:
 message_scope: true
 published_on: "2026-12-15"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Unread briefing"
+  - "Chat summary"
 ---

@@ -14,7 +14,11 @@ steps:
   - "Simpan dan uji dengan kalimat sederhana. Catat pesan kesalahan tanpa menyalin kunci."
 question: "Mengapa kolom kunci kosong lagi?"
 tip: "Mengganti layanan atau alamat mengosongkan kolom. Periksa tujuan sebelum mengisi ulang dan cabut kunci lama di penyedia."
-example: "Nama di dasbor bisa berbeda dari ID model untuk API."
+example: "Daftar bisa gagal dimuat meski kunci benar jika alamat halaman masuk dipakai sebagai URL dasar. Cocokkan alamat API penyedia dan periksa apakah bagian versi tertulis dua kali."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Providers"
+  - "Fetch models"
+verify: true
 ---

@@ -14,7 +14,12 @@ steps:
   - "Lihat sisa tiap desain di pratinjau pengambilan secara terpisah dari opsi animasi."
 question: "Mengapa pilihan acak hilang?"
 tip: "Pada penerbitan NFT langsung dengan harga berbeda, penerima memilih setelah melihat harga."
-example: "Satu emas, tiga perak dan enam perunggu berjumlah sepuluh. Satu per desain berjumlah tiga."
+example: "Satu lencana emas, tiga perak, dan enam perunggu berjumlah sepuluh. Jika peserta pertama mengambil yang emas, sembilan sisanya hanya tersedia dalam warna perak atau perunggu."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Add design"
+  - "Choice"
+  - "Random"
+web_labels: true
 ---

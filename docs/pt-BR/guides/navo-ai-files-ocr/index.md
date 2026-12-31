@@ -14,7 +14,10 @@ steps:
   - "Peça a primeira e a última linha e compare os números com o original."
 question: "Por que vejo a miniatura, mas não recebo resposta?"
 tip: "Confira o formato, as permissões, o limite de leitura e os recursos do modelo."
-example: "Se a última linha deveria terminar em 742, uma resposta sem esse número merece nova conferência."
+example: "Use uma conta de teste que termine com “Total 742”. Se só vier o cabeçalho, anexe a última página sozinha. Assim dá para distinguir texto cortado de erro na leitura do número."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Text attachment read limit (MiB)"
+exercise: true
 ---

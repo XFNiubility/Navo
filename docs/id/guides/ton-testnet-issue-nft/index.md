@@ -14,7 +14,11 @@ steps:
   - "Sesudah konfirmasi periksa status koleksi dan halaman penerima."
 question: "Jika harga nol apakah perlu saldo?"
 tip: "Biaya jaringan dan uang muka eksekusi mungkin tetap diperlukan."
-example: "Acara gratis bisa memberi lencana biasa dan menawarkan peningkatan kemudian."
+example: "Agar teman yang belum punya dompet juga bisa ikut reuni dan mengambil lencana, pilih lencana biasa dengan peningkatan opsional. Pencetakan NFT langsung tetap memerlukan dompet meski harganya nol."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Allow NFT upgrades"
+  - "Direct mint"
+web_labels: true
 ---

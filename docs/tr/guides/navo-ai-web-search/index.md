@@ -14,7 +14,11 @@ steps:
   - "Belirli bir ayrıntı isteyin ve yayımlanan metinle karşılaştırın."
 question: "Sayfaya giriş gerekiyorsa ne yapmalıyım?"
 tip: "Açık bir kaynak veya paylaşmaya yetkili olduğunuz kısa bir alıntı kullanın."
-example: "Arama sonucunda eski çalışma saatleri kalmış olabilir."
+example: "Bir müzenin bayram günü kaçta kapandığını sorun. Sayfadaki tarihli duyuruyu bulun. Arama sonucunda yalnızca normal çalışma saatleri yer alabilir."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Search Services"
+  - "Web Search"
+exercise: true
 ---

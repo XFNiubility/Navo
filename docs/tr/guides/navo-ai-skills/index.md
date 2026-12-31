@@ -14,7 +14,11 @@ steps:
   - "Geçerli sohbette deneyin ve işiniz bitince seçimi kaldırın."
 question: "İçe aktardım ama neden çalışmıyor?"
 tip: "Genel etkinleştirmeyi, asistanı ve sohbet seçeneklerini kontrol edin."
-example: "Alışveriş listesini kategorilere ayırma becerisi açıkken ve kapalıyken karşılaştırın."
+example: "On sözcüğü aşan başlıklar için uyarı veren bir beceri deneyin. Düzeltme asistanına on iki sözcüklük bir başlık verin. Çeviri asistanında aynı becerinin kapalı kaldığını kontrol edin."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Skills"
+  - "Import skill"
+exercise: true
 ---

@@ -14,7 +14,12 @@ steps:
   - "Comparte el enlace de venta cuando esté disponible para comprar."
 question: "¿Por qué hay dos confirmaciones?"
 tip: "La cartera puede separar las acciones. Revisa qué parte del pedido ya se completó. La venta pública puede aparecer en el mercado. La venta por enlace queda fuera de la lista, aunque cualquiera con el enlace puede abrirla."
-example: "Para una oferta privada usa la ficha de venta en lugar del cartel de entrega."
+example: "Enviar la oferta a una amiga no le reserva el número. Si reenvía el enlace, otra persona podrá abrirlo. El QR del evento sigue llevando a la página de recogida."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Public"
+  - "Link only"
+  - "Share sale link"
+web_labels: true
 ---

@@ -14,7 +14,10 @@ steps:
   - "Simpan gambar, kembali ke editor dan pilih berkas. Periksa potongan dalam ukuran kecil."
 question: "Mengapa gambar lama masih terlihat?"
 tip: "Kembali saja tidak mengganti gambar. Pilih berkas yang disimpan di perangkat."
-example: "Coba bel sepeda jingga di tengah tanpa tulisan."
+example: "Coba “Bel sepeda jingga di latar putih persegi, beri jarak di sekitar tuas, tanpa tulisan”. Jika tuas hilang di pratinjau kecil, perlebar bingkai potong."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Create in AI Assistant"
+exercise: true
 ---

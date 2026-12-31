@@ -14,7 +14,10 @@ steps:
   - "İlk ve son satırı isteyin, sayıları aslıyla karşılaştırın."
 question: "Önizleme var ama neden yanıt yok?"
 tip: "Biçimi, izinleri, okuma sınırını ve model özelliklerini kontrol edin."
-example: "Belge 742 ile bitiyorsa bu sayıyı sonuçta arayın."
+example: "Deneme faturasının sonunda “Toplam 742” yazsın. Yalnızca başlık gelirse son sayfayı tek başına ekleyin. Böylece metnin kesilmesiyle rakamın yanlış okunmasını ayırabilirsiniz."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Text attachment read limit (MiB)"
+exercise: true
 ---

@@ -11,10 +11,16 @@ description: "Stay on the same Telegram account. A successful save extends the d
 steps:
   - "Wait for the synced status on the original device. Check for a separate local-photo notice."
   - "Open Drafts in the Navo badge center or under Issue on the website or Mini App. Compare the update time and design count."
-  - "If two devices edited the same draft, review the remote version or keep a separate copy. Issue only the intended version."
+  - "When edits conflict, Navo lets you inspect the remote draft or save a copy. The site and Mini App automatically save a separate copy on an autosave conflict. Compare the timestamps before issuing."
 question: "Do claims also expire after seven days?"
 tip: "The draft lifetime is separate from the claim deadline. Expired private artwork needs to be uploaded again."
 example: "The laptop has a new title and the phone has a repaired cutout. Keep both drafts until you have checked the cover and text."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Create"
+  - "Drafts"
+  - "Draft synced"
+web_labels: true
+verify: true
 ---

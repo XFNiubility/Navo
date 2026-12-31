@@ -14,7 +14,10 @@ steps:
   - "Prueba un aviso único y deshabilita las repeticiones innecesarias."
 question: "¿Se enviará al chat de Telegram?"
 tip: "Para enviar un mensaje a otra persona usa el envío programado del chat."
-example: "Una lista para las nueve se puede preparar antes. Actualiza los datos en directo a esa hora."
+example: "La lista de equipaje para las nueve se puede preparar antes. Si necesitas saber si el tren de las nueve lleva retraso, consúltalo al recibir el aviso. La respuesta pudo generarse antes."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Scheduled tasks"
+exercise: true
 ---

@@ -14,7 +14,12 @@ steps:
   - "Tasarım stoklarını ayrı inceleyin. Günlük ziyaretler tahminidir."
 question: "Paylaşım sayısı teslim edilen mesaj mı?"
 tip: "Sayım paylaşım paneli açıldığında yapılır. Teslimatı doğrulamaz."
-example: "Toplam stok görünürken bir tasarım tükenmiş olabilir."
+example: "Düzenleyen kişi paylaşım panelini üç kez açıp bağlantıyı yalnızca bir kez gönderse bile istatistiklerde üç paylaşım görünebilir."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Event QR and live display"
+  - "Open live view"
+web_labels: true
+verify: true
 ---

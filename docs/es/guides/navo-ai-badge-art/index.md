@@ -14,7 +14,10 @@ steps:
   - "Vuelve al borrador, selecciona la nueva imagen y revisa el recorte circular."
 question: "¿Por qué sigue el dibujo anterior?"
 tip: "Volver al editor no sustituye la imagen automáticamente."
-example: "Prueba con un timbre naranja centrado en un cuadrado, sin letras y con margen ancho."
+example: "Prueba «Timbre naranja de bicicleta sobre fondo blanco cuadrado, con espacio alrededor de la palanca y sin letras». Si al reducirlo se corta la palanca, amplía el recorte."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Create in AI Assistant"
+exercise: true
 ---

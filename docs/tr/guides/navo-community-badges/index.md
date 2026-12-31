@@ -14,8 +14,12 @@ steps:
   - "Katılımcılar bağlantıyı açıp hesabı kontrol eder, alımı onaylar ve numarayı Rozetlerim’de bulur."
 question: "Bağlantıyı açınca neden rozet gelmedi?"
 tip: "Uygunluğu, kalan adedi ve süreyi kontrol edip alımı onaylayın."
-example: "30 kişilik turda bağlantıyı gruba yollamadan önce bir katılımcıya sayfayı kontrol ettirin."
+example: "Bisiklet turu için 30 rozet çıkardınız. Bağlantıyı açtığınızda hâlâ 30 rozet vardır. İlk katılımcı rozetini alınca 29 kalır."
 hub: true
 published_on: "2026-12-21"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Badge Center"
+  - "Create a badge"
+  - "Preview and issue"
 ---

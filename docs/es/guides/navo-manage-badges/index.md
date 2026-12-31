@@ -14,7 +14,12 @@ steps:
   - "Crea la siguiente edición y revisa cantidad, destinatarios, plazo y visibilidad."
 question: "¿La nueva no está en el catálogo?"
 tip: "Al reutilizar el diseño se inicia sin publicar en el catálogo."
-example: "Si aún quedan carteles antiguos, pausa la edición anterior."
+example: "El cartel del sábado pasado sigue en la pared. Pausa esa edición y vuelve a escanear el cartel para comprobarlo. Para este sábado imprime el QR de la nueva edición."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Pause"
+  - "Resume"
+  - "New edition"
+web_labels: true
 ---

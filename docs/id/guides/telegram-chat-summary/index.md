@@ -14,7 +14,7 @@ steps:
   - "Cek koreksi terakhir di pesan asli. Pilih 24 jam atau 7 hari untuk memperluas rentang."
 question: "Bagaimana jika semua pesan sudah dibaca?"
 tip: "Navo tidak otomatis mengambil riwayat lama. Pilih rentang sendiri. Pesan terlindungi atau kedaluwarsa mungkin tidak tersedia."
-example: "Jika tempat bertemu berganti setelah makan siang, pastikan nama jembatan di pesan terbaru."
+example: "Saat hendak berangkat, ikhtisar hanya membahas makan siang. Anda sudah membaca perubahan lokasi tiga jam lalu. Lihat pesan 24 jam terakhir untuk menemukan jadwal pukul 08.30 di gerbang timur."
 illustration: "Contoh tampilan Navo 4.3.4 dengan data fiktif"
 timeline:
   - "Sudah dibaca 2 hari lalu"
@@ -27,4 +27,7 @@ timeline:
 message_scope: true
 published_on: "2026-12-15"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Unread briefing"
+  - "Chat summary"
 ---

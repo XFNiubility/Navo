@@ -14,7 +14,10 @@ steps:
   - "Prueba la misma oración en dos conversaciones nuevas."
 question: "¿Por qué cambió el tono?"
 tip: "Comprueba el modelo, el historial y las tarjetas de instrucciones activas."
-example: "El corrector marca erratas y el traductor conserva el nombre Navo."
+example: "Escribe «Navo a recibido el archivo». El corrector debería cambiar «a» por «ha». El traductor debería conservar el nombre Navo en la traducción."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Assistant Quick Phrase"
+exercise: true
 ---

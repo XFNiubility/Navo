@@ -14,7 +14,13 @@ steps:
   - "Pisahkan uang muka, pengembalian dan biaya walau dua peran memakai alamat sama."
 question: "Mengapa perubahan saldo berbeda dari harga?"
 tip: "Biaya jaringan, uang muka dan pengembalian ikut memengaruhi saldo. Periksa bukti pesanan terkait."
-example: "Jika kreator membeli kembali karya, pengembalian uang muka pembeli bukan pendapatan kreator."
+example: "Dalam penjualan kembali seharga 40 TON uji, kontrak mengalokasikan 38 untuk penjual, 1 untuk kreator, dan 1 untuk platform. Cocokkan tiap dana masuk dengan buktinya. Pengembalian uang muka pembeli dicatat terpisah."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Seller received"
+  - "Royalty received"
+  - "Execution refund received"
+web_labels: true
+verify: true
 ---

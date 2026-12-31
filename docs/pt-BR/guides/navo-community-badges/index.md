@@ -14,8 +14,12 @@ steps:
   - "Os participantes abrem o link, conferem a conta e confirmam o resgate. O número aparece em Meus emblemas."
 question: "Por que abrir o link não foi suficiente?"
 tip: "É preciso confirmar o resgate. Verifique público, prazo e estoque."
-example: "Para um passeio com 30 pessoas, peça a uma delas que confira a página antes de divulgar o link."
+example: "Você emitiu 30 emblemas para uma pedalada. Abrir o link mantém o saldo em 30. Quando a primeira pessoa resgatar o seu, sobrarão 29."
 hub: true
 published_on: "2026-12-21"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Badge Center"
+  - "Create a badge"
+  - "Preview and issue"
 ---

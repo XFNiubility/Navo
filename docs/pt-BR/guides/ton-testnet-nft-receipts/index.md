@@ -14,7 +14,13 @@ steps:
   - "Separe adiantamento, devolução e taxa. Mantenha os lançamentos de cada função mesmo se o endereço coincidir."
 question: "Por que o saldo não mudou pelo preço exato?"
 tip: "Taxas, adiantamentos e devoluções também afetam o saldo. Confira os valores efetivos daquele pedido."
-example: "Se o criador também vendeu a peça, confira as duas funções no mesmo recibo."
+example: "Em uma revenda por 40 TON de teste, o contrato destina 38 ao vendedor, 1 ao criador e 1 à plataforma. Confira cada crédito no comprovante. A devolução do adiantamento ao comprador é separada."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Seller received"
+  - "Royalty received"
+  - "Execution refund received"
+web_labels: true
+verify: true
 ---

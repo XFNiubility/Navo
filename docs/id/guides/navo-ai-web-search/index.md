@@ -14,7 +14,11 @@ steps:
   - "Minta satu rincian lalu bandingkan dengan teks yang diterbitkan."
 question: "Bagaimana jika harus masuk?"
 tip: "Gunakan sumber publik atau kutipan pendek yang boleh Anda bagikan."
-example: "Cuplikan pencarian bisa masih menampilkan jam buka lama."
+example: "Cari jadwal museum lalu tanyakan jam tutup pada hari libur. Cocokkan dengan pengumuman bertanggal di halaman museum. Cuplikan pencarian bisa hanya memuat jadwal biasa."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Search Services"
+  - "Web Search"
+exercise: true
 ---

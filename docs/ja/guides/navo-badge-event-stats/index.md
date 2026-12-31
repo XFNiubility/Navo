@@ -14,7 +14,12 @@ steps:
   - "絵柄ごとの残数を見ます。日別の訪問数は目安として扱います。"
 question: "共有数は送信された件数ですか？"
 tip: "共有パネルを開いた回数です。相手に届いたかは確認できません。"
-example: "全体では残っていても、一つの絵柄は配布終了の場合があります。"
+example: "主催者が共有画面を3回開いてリンクを1回だけ送った場合でも、共有回数は3回と表示されることがあります。"
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Event QR and live display"
+  - "Open live view"
+web_labels: true
+verify: true
 ---

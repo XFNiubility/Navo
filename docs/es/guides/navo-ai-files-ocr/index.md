@@ -14,7 +14,10 @@ steps:
   - "Pregunta por detalles de la primera y la última página y compáralos con el archivo."
 question: "¿Por qué solo aparece una miniatura?"
 tip: "Comprueba el formato, los permisos de lectura y las capacidades del modelo."
-example: "Coloca el código 742 al final. Si falta, prueba a dividir el documento."
+example: "Prueba una factura ficticia que termine en «Total 742». Si solo aparece el encabezado, adjunta la última página por separado para distinguir un texto incompleto de un error al leer la cifra."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Text attachment read limit (MiB)"
+exercise: true
 ---

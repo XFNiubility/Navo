@@ -14,8 +14,12 @@ steps:
   - "İlk hesaba dönüp tam adresi karşılaştırın."
 question: "Bağlantıyı kaldırmak varlıkları taşır mı?"
 tip: "Bağlama ve ayırma tek başına bakiye veya NFT aktarmaz. Herkese açık test ağındaki denemeler sitede ve özel bir iPhone sürümünde yapıldı. Mağaza sürümündeki erişimi ayrıca kontrol edin."
-example: "Telegram hesabı değiştiyse isteği başlatan hesaba dönün."
+example: "Bağlantıyı A hesabında başlattıysanız ve Telegram B hesabını açtıysa A’ya dönün. İsimler aynı olsa bile Navo’daki tam adresi cüzdandakiyle karşılaştırın."
 hub: true
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Wallet"
+  - "Connect test wallet"
+web_labels: true
 ---

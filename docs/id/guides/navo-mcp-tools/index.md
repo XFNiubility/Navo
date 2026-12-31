@@ -14,7 +14,11 @@ steps:
   - "Uji pencarian sederhana, tolak permintaan dan tinjau hasilnya. Putuskan koneksi dan cabut akses saat selesai."
 question: "Di mana mengecek akses di ponsel?"
 tip: "Saat obrolan terbuka periksa alat dan bagian Data dan privasi."
-example: "Mulai dengan membaca daftar uji sebelum mengizinkan perubahan."
+example: "Minta alat berkas menampilkan nama dua PDF contoh. Jika yang muncul justru permintaan izin mengganti nama, tolak lalu periksa nama alat dan parameternya."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Add MCP"
+  - "MCP Servers"
+exercise: true
 ---

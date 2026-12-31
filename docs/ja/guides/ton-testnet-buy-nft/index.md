@@ -14,7 +14,12 @@ steps:
   - "確定後に注文とウォレットを照合し、番号の新しい所有者を確認します。"
 question: "戻ってきた分はどこで確認できますか？"
 tip: "取引記録で購入者への前払いの返却とネットワーク手数料を分けて確認します。"
-example: "ポスターと金額が違うときは署名前に内訳を読みます。"
+example: "前払い分の返金が表示されたら、注文番号と返金先を確認します。支払いに使ったウォレットへの返金と出品者への入金は別の明細です。"
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Buy"
+  - "Execution refund received"
+web_labels: true
+verify: true
 ---

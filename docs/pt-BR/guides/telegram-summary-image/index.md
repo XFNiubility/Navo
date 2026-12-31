@@ -14,9 +14,13 @@ steps:
   - "Salve o PNG ou escolha o destino. Se precisar editar, copie o texto antes."
 question: "Posso esconder um telefone na prévia?"
 tip: "Cancele o compartilhamento, copie o resumo e remova o número no texto antes de enviar."
-example: "Em um resumo sobre a pedalada, veja se o lembrete das luzes ficou inteiro no rodapé."
+example: "O pedal sai no sábado às 8h30 do portão leste. A confirmação é até sexta à noite. Repita esse prazo na mensagem para o pessoal encontrá-lo pela busca."
 illustration: "Exemplo do Navo 4.3.4 com dados fictícios"
 message_scope: true
 published_on: "2026-12-21"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Share image"
+  - "Copy"
+image_alt: "Pedal de sábado. Encontro no sábado, às 8h30, no portão leste. A ponte está fechada, então vamos pela margem do rio. Confirme até sexta à noite."
 ---

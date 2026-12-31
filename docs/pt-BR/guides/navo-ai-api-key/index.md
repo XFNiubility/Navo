@@ -14,7 +14,11 @@ steps:
   - "Salve o modelo e teste com uma frase sem dados pessoais. Anote o erro sem copiar a chave."
 question: "Por que a chave sumiu do formulário?"
 tip: "Trocar o serviço ou o endereço limpa o campo. Confira o destino antes de digitar de novo e revogue chaves antigas no provedor."
-example: "O nome comercial da opção no painel pode ser diferente do identificador da API."
+example: "Se você colou a página de login no campo de URL base, a lista pode falhar mesmo com a chave certa. Compare com a URL da API e veja se a versão aparece duas vezes no caminho."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Providers"
+  - "Fetch models"
+verify: true
 ---

@@ -14,7 +14,13 @@ steps:
   - "Kesinti sonrası yeniden denemeden önce Rozetlerim’e bakın."
 question: "Arkadaşım alabildi, ben neden alamıyorum?"
 tip: "Alıcı kısıtlarını, duraklatmayı ve tasarım stoklarını inceleyin."
-example: "Arkadaşınızın 007 numaralı kartından sonra etkinlik sayfasını açıp kendi numaranızı alın."
+example: "Arkadaşınız 007 numaralı kartını paylaştı. Varsa “Claim your own” seçeneğine dokunun, yoksa etkinlik bağlantısını isteyin. 007 arkadaşınızda kalır."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Numbered card"
+  - "Claim your own"
+  - "My number"
+web_labels: true
+verify: true
 ---

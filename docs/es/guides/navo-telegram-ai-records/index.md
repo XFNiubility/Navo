@@ -14,8 +14,12 @@ steps:
   - "En el otro dispositivo verifica la cuenta, restaura la copia y busca la nota."
 question: "¿Se reactivan las respuestas automáticas?"
 tip: "La restauración solo combina registros. Revisa las reglas aparte."
-example: "Si falta una reunión de trabajo, comprueba que no estés en tu cuenta personal."
+example: "Antes de hacer la copia, añade «Confirmar sala 14» como nota a un resumen de prueba. Tras restaurar, busca el chat en los registros y abre la nota."
 message_scope: true
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Telegram records"
+  - "Encrypted backup"
+  - "Restore records"
 ---

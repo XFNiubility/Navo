@@ -14,7 +14,13 @@ steps:
   - "Separa anticipo, devolución y comisión, incluso si dos funciones usan la misma dirección."
 question: "¿Por qué el saldo cambió en otra cantidad?"
 tip: "Verifica todos los movimientos de ese pedido, incluidas las comisiones."
-example: "Si el creador recompra su obra, la devolución del anticipo no es ingreso de autor."
+example: "En una reventa por 40 TON de prueba, el contrato asigna 38 al vendedor, 1 al creador y 1 a la plataforma. Comprueba cada abono en su recibo. La devolución del anticipo al comprador se registra aparte."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Seller received"
+  - "Royalty received"
+  - "Execution refund received"
+web_labels: true
+verify: true
 ---

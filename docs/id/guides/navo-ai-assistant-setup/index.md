@@ -14,8 +14,12 @@ steps:
   - "Pilih model, kirim pertanyaan singkat lalu periksa jawaban dan catatan penggunaan."
 question: "Apakah tombol tambah ikut mengirim obrolan Telegram?"
 tip: "Membuka asisten tidak otomatis melampirkan riwayat atau draf. Periksa teks dan lampiran sebelum mengirim."
-example: "Minta daftar perlengkapan bersepeda. Cek apakah ada air, helm, dan lampu."
+example: "Coba tulis “Buat daftar berisi air, helm, dan lampu saja”. Jika ada tambahan, balas “Sisakan tiga barang yang saya sebut tadi” untuk menguji apakah asisten mengikuti percakapan."
 hub: true
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Connect via API"
+  - "Search models"
+exercise: true
 ---

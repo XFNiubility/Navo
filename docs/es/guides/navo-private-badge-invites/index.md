@@ -14,7 +14,12 @@ steps:
   - "Comprueba la lista y envía el enlace. Cada persona debe confirmar."
 question: "¿Ha caducado el código?"
 tip: "Dura 15 minutos. Solicita otro desde la misma cuenta."
-example: "Autoriza individualmente a tres voluntarios aunque el enlace circule por todo el grupo."
+example: "Comparte el código de destinatario de 15 minutos solo con quien emite la insignia. El código de 3 minutos sirve para iniciar sesión en la web y no se comparte."
 published_on: "2026-12-31"
 last_modified_at: "2026-12-31"
+buttons:
+  - "Recipients only"
+  - "Get recipient code"
+web_labels: true
+verify: true
 ---
