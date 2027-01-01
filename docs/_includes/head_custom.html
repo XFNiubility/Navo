@@ -1,12 +1,45 @@
+{% unless page.sitemap == false %}
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5Q427T4D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8846782544598831"
+        crossorigin="anonymous"></script>
+{% endunless %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
 <meta name="theme-color" content="#2D7FF9">
+{% if page.url == '/privacy.html' or page.url == '/zh-CN/privacy.html' %}
+<link rel="alternate" hreflang="en" href="{{ '/privacy.html' | absolute_url }}">
+<link rel="alternate" hreflang="zh-CN" href="{{ '/zh-CN/privacy.html' | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ '/privacy.html' | absolute_url }}">
+{% endif %}
+{% if page.kind == 'guide' and page.published_on and page.last_modified_at %}
+<meta property="article:published_time" content="{{ page.published_on | date_to_xmlschema }}">
+<meta property="article:modified_time" content="{{ page.last_modified_at | date_to_xmlschema }}">
+{% endif %}
+{% if page.layout == 'product' %}
 <meta property="og:site_name" content="Navo">
-<meta property="og:type" content="website">
-<meta property="og:image" content="{{ '/images/banner.png' | absolute_url }}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="{{ '/images/banner.png' | absolute_url }}">
-<link rel="icon" href="{{ '/images/banner.png' | relative_url }}" type="image/png">
+<meta property="og:type" content="{% if page.kind == 'guide' %}article{% else %}website{% endif %}">
+{% endif %}
+{% assign social_image = '/images/banner.png' %}
+{% if page.view == 'share' %}
+  {% assign social_image = '/images/guides/share-' | append: page.lang | append: '.png' %}
+{% elsif page.view == 'desktop' %}
+  {% assign social_image = '/images/guides/account-2.png' %}
+{% elsif page.view == 'accounts' %}
+  {% assign social_image = '/images/preview/mobile/drawer.webp' %}
+{% elsif page.view == 'folders' %}
+  {% assign social_image = '/images/preview/macos/drawer.webp' %}
+{% endif %}
+<meta property="og:image" content="{{ social_image | absolute_url }}">
+<meta property="og:image:alt" content="{{ page.image_alt | default: page.short | default: page.title | default: 'Navo Messenger' | escape }}">
+<meta name="twitter:image:alt" content="{{ page.image_alt | default: page.short | default: page.title | default: 'Navo Messenger' | escape }}">
+{% if page.layout == 'product' %}<meta name="twitter:card" content="summary_large_image">{% endif %}
+<meta name="twitter:image" content="{{ social_image | absolute_url }}">
+<link rel="icon" href="{{ '/images/navo.png' | relative_url }}" type="image/png">
 <script src="{{ '/assets/js/release-links.js' | relative_url }}" defer></script>
